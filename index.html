@@ -1,10 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vite-app</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>%CHARACTER% — чары</title>
+    <meta
+      name="description"
+      content="Чары %CHARACTER% в WoW Forever: реагенты и ссылки на Wowhead. Enchants by %CHARACTER% in WoW Forever: reagents and Wowhead links."
+    />
+    <link rel="icon" type="image/jpeg" href="./favicon.jpg" />
+    <meta name="color-scheme" content="dark light" />
+    <script>
+      // The theme before the page draws (the same rule as ThemeProvider), so it does not flash.
+      var dark = window.matchMedia("(prefers-color-scheme: dark)").matches
+      try {
+        var stored = localStorage.getItem("theme")
+        if (stored === "dark") dark = true
+        else if (stored === "light") dark = false
+      } catch (e) {
+        // Storage blocked: the system's theme.
+      }
+      document.documentElement.classList.add(dark ? "dark" : "light")
+      document.documentElement.style.colorScheme = dark ? "dark" : "light"
+    </script>
   </head>
   <body>
     <div id="root"></div>

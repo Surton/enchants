@@ -1,0 +1,2302 @@
+{
+  "spell": {
+    "7418": {
+      "ru": {
+        "name": "Чары для наручей: низшая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 2."
+      },
+      "en": {
+        "name": "Enchant Bracer - Inferior Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to increase the Stamina of the wearer by 2."
+      }
+    },
+    "7420": {
+      "en": {
+        "name": "Enchant Chest - Inferior Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: низшая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 2."
+      }
+    },
+    "7426": {
+      "en": {
+        "name": "Enchant Chest - Minor Absorption",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: малое поглощение",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, с вероятностью 2% поглощающие 10 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      }
+    },
+    "7428": {
+      "en": {
+        "name": "Enchant Bracer - Minor Deflect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3."
+      },
+      "ru": {
+        "name": "Чары для браслетов: малое отражение",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие навык защиты на 3."
+      }
+    },
+    "7443": {
+      "en": {
+        "name": "Enchant Chest - Minor Intellect",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: слабый интеллект",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие интеллект на 2."
+      }
+    },
+    "7454": {
+      "en": {
+        "name": "Enchant Cloak - Minor Resistance",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2."
+      },
+      "ru": {
+        "name": "Чары для плаща: малое сопротивление магии",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу чары, повышающие сопротивление всем школам магии на 2."
+      }
+    },
+    "7457": {
+      "en": {
+        "name": "Enchant Bracer - Minor Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers so they increase the wearer's Stamina by 3."
+      },
+      "ru": {
+        "name": "Чары для браслетов: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 3."
+      }
+    },
+    "7745": {
+      "en": {
+        "name": "Enchant 2H Weapon - Minor Impact",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: малый импульс",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 4 ед."
+      }
+    },
+    "7748": {
+      "en": {
+        "name": "Enchant Chest - Lesser Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 3."
+      }
+    },
+    "7771": {
+      "en": {
+        "name": "Enchant Cloak - Minor Protection",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to increase armor by 10."
+      },
+      "ru": {
+        "name": "Чары для плаща: слабая броня",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к плащу чары, укрепляющие броню на 10."
+      }
+    },
+    "7779": {
+      "en": {
+        "name": "Enchant Bracer - Minor Agility",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers so they increase the wearer's Agility by 3."
+      },
+      "ru": {
+        "name": "Чары для браслетов: малая ловкость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие ловкость на 3."
+      }
+    },
+    "7788": {
+      "en": {
+        "name": "Enchant Weapon - Minor Striking",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 1 additional point of damage."
+      },
+      "ru": {
+        "name": "Чары для оружия: малый разящий удар",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 1 ед."
+      }
+    },
+    "7793": {
+      "ru": {
+        "name": "Чары для двуручного оружия: малый интеллект",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя чары, повышающие интеллект на 5."
+      },
+      "en": {
+        "name": "Enchant 2H Weapon - Lesser Intellect",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect."
+      }
+    },
+    "7857": {
+      "ru": {
+        "name": "Чары для нагрудника: выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 4."
+      },
+      "en": {
+        "name": "Enchant Chest - Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4."
+      }
+    },
+    "7859": {
+      "en": {
+        "name": "Enchant Bracer - Lesser Spirit",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a bracer so it increases the wearer's Spirit by 4."
+      },
+      "ru": {
+        "name": "Чары для браслета: малый дух",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие дух на 4."
+      }
+    },
+    "7861": {
+      "en": {
+        "name": "Enchant Cloak - Lesser Fire Resistance",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak so that it increases resistance to fire by 10."
+      },
+      "ru": {
+        "name": "Чары для плаща: малое сопротивление огню",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу чары, повышающие сопротивление огню на 10."
+      }
+    },
+    "7863": {
+      "en": {
+        "name": "Enchant Boots - Minor Stamina",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3."
+      },
+      "ru": {
+        "name": "Чары для обуви: малая выносливость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к обуви чары, повышающие выносливость на 3."
+      }
+    },
+    "7867": {
+      "en": {
+        "name": "Enchant Boots - Minor Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3."
+      },
+      "ru": {
+        "name": "Чары для обуви: малая ловкость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к обуви чары, повышающие ловкость на 3."
+      }
+    },
+    "13378": {
+      "en": {
+        "name": "Enchant Shield - Minor Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3."
+      },
+      "ru": {
+        "name": "Чары для щита: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к щиту чары, повышающие выносливость на 3."
+      }
+    },
+    "13421": {
+      "en": {
+        "name": "Enchant Cloak - Lesser Protection",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to increase armor by 20."
+      },
+      "ru": {
+        "name": "Чары для плаща: малая защита",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу чары, укрепляющие броню на 20."
+      }
+    },
+    "13464": {
+      "ru": {
+        "name": "Чары для плаща: малая защита",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на щит чар, усиливающих броню на 30 ед."
+      },
+      "en": {
+        "name": "Enchant Shield - Lesser Protection",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a shield to increase its armor by 30."
+      }
+    },
+    "13485": {
+      "en": {
+        "name": "Enchant Shield - Lesser Spirit",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give 3 spirit."
+      },
+      "ru": {
+        "name": "Чары для щита: малый дух",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на щит чар, повышающих дух на 3 ед."
+      }
+    },
+    "13501": {
+      "en": {
+        "name": "Enchant Bracer - Lesser Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a bracer so it increases the wearer's Stamina by 4."
+      },
+      "ru": {
+        "name": "Чары для браслетов: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 4."
+      }
+    },
+    "13503": {
+      "en": {
+        "name": "Enchant Weapon - Lesser Striking",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 2 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для оружия: малый разящий удар",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 2 ед."
+      }
+    },
+    "13529": {
+      "en": {
+        "name": "Enchant 2H Weapon - Lesser Impact",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: малый импульс",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 5 ед."
+      }
+    },
+    "13538": {
+      "en": {
+        "name": "Enchant Chest - Lesser Absorption",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: малое поглощение",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, с вероятностью 5% поглощающие 25 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      }
+    },
+    "13607": {
+      "en": {
+        "name": "Enchant Chest - Intellect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: интеллект",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие интеллект на 4."
+      }
+    },
+    "13620": {
+      "en": {
+        "name": "Enchant Gloves - Fishing",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +2 fishing skill."
+      },
+      "ru": {
+        "name": "Чары для перчаток: рыбная ловля",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на перчатки чар, повышающих навык \"Рыбная ловля\" на 2 ед."
+      }
+    },
+    "13622": {
+      "ru": {
+        "name": "Чары для браслетов: малый интеллект",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие интеллект на 3."
+      },
+      "en": {
+        "name": "Enchant Bracer - Lesser Intellect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a bracer so it increases the wearer's Intellect by 3."
+      }
+    },
+    "13626": {
+      "en": {
+        "name": "Enchant Chest - Minor Stats",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +1 to all stats."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: слабое повышение характеристик",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие все характеристики на 1."
+      }
+    },
+    "13631": {
+      "en": {
+        "name": "Enchant Shield - Lesser Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give 5 Stamina."
+      },
+      "ru": {
+        "name": "Чары для щита: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к щиту чары, повышающие выносливость на 5."
+      }
+    },
+    "13635": {
+      "en": {
+        "name": "Enchant Cloak - Defense",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to give 30 additional armor."
+      },
+      "ru": {
+        "name": "Чары для плаща: защита III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу постоянные чары, укрепляющие броню на 30."
+      }
+    },
+    "13637": {
+      "en": {
+        "name": "Enchant Boots - Lesser Agility",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +4 Agility."
+      },
+      "ru": {
+        "name": "Чары для обуви: малая ловкость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к обуви чары, повышающие ловкость на 4."
+      }
+    },
+    "13640": {
+      "en": {
+        "name": "Enchant Chest - Greater Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to give +6 Stamina."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: большая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 6."
+      }
+    },
+    "13642": {
+      "en": {
+        "name": "Enchant Bracer - Spirit",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +5 Spirit."
+      },
+      "ru": {
+        "name": "Чары для браслетов: дух III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие дух на 5."
+      }
+    },
+    "13644": {
+      "en": {
+        "name": "Enchant Boots - Lesser Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +4 Stamina."
+      },
+      "ru": {
+        "name": "Чары для обуви: малая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к обуви чары, повышающие выносливость на 4."
+      }
+    },
+    "13648": {
+      "en": {
+        "name": "Enchant Bracer - Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +5 Stamina."
+      },
+      "ru": {
+        "name": "Чары для браслетов: выносливость III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 5."
+      }
+    },
+    "13655": {
+      "en": {
+        "name": "Enchant Weapon - Lesser Elemental Slayer",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals."
+      },
+      "ru": {
+        "name": "Чары для оружия: малый убийца элементалей",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый элементалям урон на 6 ед."
+      }
+    },
+    "13657": {
+      "en": {
+        "name": "Enchant Cloak - Fire Resistance",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to give 12 Fire Resistance."
+      },
+      "ru": {
+        "name": "Чары для плаща: сопротивление огню",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу чары, повышающие сопротивление огню на 12."
+      }
+    },
+    "13659": {
+      "en": {
+        "name": "Enchant Shield - Spirit",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give 5 Spirit."
+      },
+      "ru": {
+        "name": "Чары для щита: дух",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на щит чар, повышающих дух на 5 ед."
+      }
+    },
+    "13661": {
+      "en": {
+        "name": "Enchant Bracer - Strength",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +5 Strength."
+      },
+      "ru": {
+        "name": "Чары для браслетов: сила III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие силу на 5."
+      }
+    },
+    "13663": {
+      "en": {
+        "name": "Enchant Chest - Greater Intellect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to give +6 Intellect."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: сильный интеллект",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие интеллект на 6."
+      }
+    },
+    "13693": {
+      "en": {
+        "name": "Enchant Weapon - Striking",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 3 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для оружия: удар III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 3 ед."
+      }
+    },
+    "13695": {
+      "en": {
+        "name": "Enchant 2H Weapon - Impact",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: импульс III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 6 ед."
+      }
+    },
+    "13698": {
+      "en": {
+        "name": "Enchant Gloves - Skinning",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +5 skinning skill."
+      },
+      "ru": {
+        "name": "Чары для перчаток: снятие шкур",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на перчатки чар, повышающих навык снятия шкур на 5 ед."
+      }
+    },
+    "13700": {
+      "en": {
+        "name": "Enchant Chest - Lesser Stats",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +2 to all stats."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: малые характеристики",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на нагрудник чар, повышающих все характеристики на 2 ед."
+      }
+    },
+    "13746": {
+      "en": {
+        "name": "Enchant Cloak - Greater Defense",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to give 60 additional armor."
+      },
+      "ru": {
+        "name": "Чары для плаща: защита IV",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к плащу постоянные чары, укрепляющие броню на 60."
+      }
+    },
+    "13794": {
+      "en": {
+        "name": "Enchant Cloak - Resistance",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to give 3 to all resistances."
+      },
+      "ru": {
+        "name": "Чары для плаща: сопротивление",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на плащ чар, повышающих сопротивление всем видам магии на 3 ед."
+      }
+    },
+    "13815": {
+      "en": {
+        "name": "Enchant Gloves - Agility",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +7 Agility."
+      },
+      "ru": {
+        "name": "Чары для перчаток: ловкость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие ловкость на 7."
+      }
+    },
+    "13817": {
+      "en": {
+        "name": "Enchant Shield - Stamina",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give +7 Stamina."
+      },
+      "ru": {
+        "name": "Чары для щита: выносливость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к щиту чары, повышающие выносливость на 7."
+      }
+    },
+    "13822": {
+      "en": {
+        "name": "Enchant Bracer - Intellect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +5 Intellect."
+      },
+      "ru": {
+        "name": "Чары для браслетов: интеллект III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие интеллект на 5."
+      }
+    },
+    "13836": {
+      "en": {
+        "name": "Enchant Boots - Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +5 Stamina."
+      },
+      "ru": {
+        "name": "Чары для обуви: выносливость III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих выносливость на 5 ед."
+      }
+    },
+    "13841": {
+      "en": {
+        "name": "Enchant Gloves - Advanced Mining",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +5 mining skill."
+      },
+      "ru": {
+        "name": "Чары для перчаток: улучшенное горное дело",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Обучение наложению на перчатки чар, повышающих навык горного дела на 5."
+      }
+    },
+    "13858": {
+      "en": {
+        "name": "Enchant Chest - Superior Stamina",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +8 Stamina."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: высшая выносливость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 8."
+      }
+    },
+    "13882": {
+      "en": {
+        "name": "Enchant Cloak - Lesser Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a cloak to give 3 Agility."
+      },
+      "ru": {
+        "name": "Чары для плаща: малая ловкость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на плащ чар, повышающих ловкость на 3 ед."
+      }
+    },
+    "13887": {
+      "en": {
+        "name": "Enchant Gloves - Strength",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +7 Strength."
+      },
+      "ru": {
+        "name": "Чары для перчаток: сила",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие силу на 7."
+      }
+    },
+    "13890": {
+      "en": {
+        "name": "Enchant Boots - Minor Speed",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant boots to increase movement speed by 4%."
+      },
+      "ru": {
+        "name": "Чары для обуви: слабая скорость",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к обуви постоянные чары, повышающие скорость передвижения на 4%."
+      }
+    },
+    "13898": {
+      "en": {
+        "name": "Enchant Weapon - Fiery Weapon",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a melee weapon to often strike for 40 additional fire damage."
+      },
+      "ru": {
+        "name": "Чары для оружия - огненное оружие",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон большинства атак на 40 ед. урона от огня."
+      }
+    },
+    "13905": {
+      "en": {
+        "name": "Enchant Shield - Greater Spirit",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give +7 Spirit."
+      },
+      "ru": {
+        "name": "Чары для щита: дух IV",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на щит чар, повышающих дух на 7 ед."
+      }
+    },
+    "13915": {
+      "en": {
+        "name": "Enchant Weapon - Demonslaying",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons."
+      },
+      "ru": {
+        "name": "Чары для оружия - убийство демонов",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих вероятность оглушения и увеличенного наносимого демонам урона."
+      }
+    },
+    "13917": {
+      "en": {
+        "name": "Enchant Chest - Superior Intellect",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to give +8 Intellect."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: высший интеллект",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие интеллект на 8."
+      }
+    },
+    "13931": {
+      "en": {
+        "name": "Enchant Bracer - Deflection",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +7 Defense."
+      },
+      "ru": {
+        "name": "Чары для браслетов: отражение III",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие навык защиты на 7."
+      }
+    },
+    "13933": {
+      "en": {
+        "name": "Enchant Shield - Frost Resistance",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give +8 Frost Resistance."
+      },
+      "ru": {
+        "name": "Чары для щита: сопротивление льду",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих сопротивление магии льда на 8 ед."
+      }
+    },
+    "13935": {
+      "en": {
+        "name": "Enchant Boots - Agility",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +5 Agility."
+      },
+      "ru": {
+        "name": "Чары для обуви: ловкость III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих ловкость на 5 ед."
+      }
+    },
+    "13937": {
+      "en": {
+        "name": "Enchant 2H Weapon - Greater Impact",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a two-handed melee weapon to do +7 damage."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: импульс IV",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на двуручное оружие ближнего боя чар, увеличивающих наносимый урон на 7 ед."
+      }
+    },
+    "13939": {
+      "en": {
+        "name": "Enchant Bracer - Greater Strength",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +7 Strength."
+      },
+      "ru": {
+        "name": "Чары для наручей: большая сила",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие силу на 7."
+      }
+    },
+    "13941": {
+      "en": {
+        "name": "Enchant Chest - Stats",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +3 to all stats."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: все характеристики III",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на нагрудник чар, повышающих все характеристики на 3 ед."
+      }
+    },
+    "13943": {
+      "en": {
+        "name": "Enchant Weapon - Greater Striking",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 4 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для оружия: удар IV",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 4 ед."
+      }
+    },
+    "13945": {
+      "en": {
+        "name": "Enchant Bracer - Greater Stamina",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +7 Stamina."
+      },
+      "ru": {
+        "name": "Чары для браслетов: выносливость IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 7."
+      }
+    },
+    "13948": {
+      "en": {
+        "name": "Enchant Gloves - Minor Haste",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant a +1% attack and casting speed bonus."
+      },
+      "ru": {
+        "name": "Чары для перчаток: малое ускорение",
+        "icon": "spell_holy_greaterheal",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие скорость атак и применения заклинаний на 1%."
+      }
+    },
+    "20009": {
+      "en": {
+        "name": "Enchant Bracer - Superior Spirit",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 Spirit."
+      },
+      "ru": {
+        "name": "Чары для браслетов: высший дух",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие дух на 9."
+      }
+    },
+    "20010": {
+      "en": {
+        "name": "Enchant Bracer - Superior Strength",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 Strength."
+      },
+      "ru": {
+        "name": "Чары для браслетов: высшая сила",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие силу на 9."
+      }
+    },
+    "20011": {
+      "en": {
+        "name": "Enchant Bracer - Superior Stamina",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 Stamina."
+      },
+      "ru": {
+        "name": "Чары для браслетов: высшая выносливость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие выносливость на 9."
+      }
+    },
+    "20012": {
+      "en": {
+        "name": "Enchant Gloves - Greater Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +10 Agility."
+      },
+      "ru": {
+        "name": "Чары для перчаток: ловкость III",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие ловкость на 10."
+      }
+    },
+    "20013": {
+      "en": {
+        "name": "Enchant Gloves - Greater Strength",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +10 Strength."
+      },
+      "ru": {
+        "name": "Чары для перчаток: сила III",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие силу на 10."
+      }
+    },
+    "20020": {
+      "en": {
+        "name": "Enchant Boots - Greater Stamina",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +7 Stamina."
+      },
+      "ru": {
+        "name": "Чары для обуви: выносливость IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих выносливость на 7 ед."
+      }
+    },
+    "20023": {
+      "en": {
+        "name": "Enchant Boots - Greater Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +7 Agility."
+      },
+      "ru": {
+        "name": "Чары для обуви: ловкость IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих ловкость на 7 ед."
+      }
+    },
+    "20024": {
+      "en": {
+        "name": "Enchant Boots - Spirit",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant boots to give +5 Spirit."
+      },
+      "ru": {
+        "name": "Чары для обуви: дух III",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на обувь чар, повышающих дух на 5 ед."
+      }
+    },
+    "20026": {
+      "en": {
+        "name": "Enchant Chest - Major Stamina",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +10 Stamina."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: великая выносливость",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Применяет к нагруднику чары, повышающие выносливость на 10."
+      }
+    },
+    "20030": {
+      "en": {
+        "name": "Enchant 2H Weapon - Superior Impact",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a two-handed melee weapon to do +9 damage."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: высший импульс",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение нРдвуручное оружие ближнего боя чар, увеличивающих наносимый урон на 9 ед."
+      }
+    },
+    "20031": {
+      "en": {
+        "name": "Enchant Weapon - Superior Striking",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to do 5 additional points of damage."
+      },
+      "ru": {
+        "name": "Чары для оружия: высший удар",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 5 ед."
+      }
+    },
+    "20033": {
+      "en": {
+        "name": "Enchant Weapon - Unholy Weapon",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage."
+      },
+      "ru": {
+        "name": "Чары для оружия - проклятое оружие",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Обучение наложению на оружие ближнего боя чар, способных с большой вероятностью накладывать на противника проклятье, снижающее наносимый им в ближнем бою урон."
+      }
+    },
+    "20034": {
+      "en": {
+        "name": "Enchant Weapon - Crusader",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 75 to 125 and increases Strength by 100 for 15 sec."
+      },
+      "ru": {
+        "name": "Чары для оружия: рыцарь",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, периодически восполняющих 75 в 125 ед. здоровья и повышающих силу на 100 ед. на 15 сек после совершения атаки."
+      }
+    },
+    "20035": {
+      "en": {
+        "name": "Enchant 2H Weapon - Major Spirit",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: дух IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на двуручное оружие ближнего боя чар, повышающих дух на 9 ед."
+      }
+    },
+    "20036": {
+      "en": {
+        "name": "Enchant 2H Weapon - Major Intellect",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Two-Handed Melee Weapon to add 9 to intellect."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: интеллект IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на двуручное оружие ближнего боя чар, повышающих интеллект на 9 ед."
+      }
+    },
+    "23800": {
+      "en": {
+        "name": "Enchant Weapon - Agility",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant a melee weapon to grant +15 Agility."
+      },
+      "ru": {
+        "name": "Чары для оружия: ловкость",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Наложение на оружие ближнего боя чар, повышающих ловкость на 15 ед."
+      }
+    },
+    "23801": {
+      "en": {
+        "name": "Enchant Bracer - Mana Regeneration",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to restore 4 mana every 5 seconds."
+      },
+      "ru": {
+        "name": "Чары для браслетов: восполнение маны",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Наложение на наручи чар, восполняющих 4 ед. маны раз в 5 сек."
+      }
+    },
+    "27837": {
+      "en": {
+        "name": "Enchant 2H Weapon - Agility",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant a two-handed melee weapon to grant +25 Agility."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия: ловкость",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Наложение на двуручное оружие ближнего боя чар, повышающих ловкость на 25 ед."
+      }
+    },
+    "1213622": {
+      "en": {
+        "name": "Enchant Gloves - Holy Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to increase holy damage by up to 20."
+      },
+      "ru": {
+        "name": "Чары для перчаток: священная сила",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам постоянные чары, увеличивающие урон от светлой магии максимум на 20 ед."
+      }
+    },
+    "1219579": {
+      "en": {
+        "name": "Enchant Off-Hand - Wisdom",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit."
+      },
+      "ru": {
+        "name": "Чары для предмета в левой руке - мудрость",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Применяет к предмету в левой руке постоянные чары, повышающие интеллект на 6, а дух – на 5."
+      }
+    },
+    "1219580": {
+      "en": {
+        "name": "Enchant 2H Weapon - Spellblasting",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Permanently enchant a 2H Weapon to add 65 Spell Power."
+      },
+      "ru": {
+        "name": "Чары для двуручного оружия - взрыв чар",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Применяет к двуручному оружие постоянные чары, повышающие силу заклинаний на 65."
+      }
+    },
+    "1219587": {
+      "en": {
+        "name": "Enchant Cloak - Agility",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Permanently enchant a Cloak to add 5 to agility."
+      },
+      "ru": {
+        "name": "Чары для плаща - ловкость",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Применяет к плащу постоянные чары, повышающие ловкость на 5."
+      }
+    },
+    "1220624": {
+      "en": {
+        "name": "Enchant Bracer - Greater Spellpower",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Permanently enchant Bracers to add 16 to spell power."
+      },
+      "ru": {
+        "name": "Чары для наручей - сила заклинаний II",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Применяет к наручам постоянные чары, повышающие силу заклинаний на 16."
+      }
+    },
+    "1248528": {
+      "en": {
+        "name": "Enchant Gloves - Advanced Skinning",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to grant +10 skinning skill."
+      },
+      "ru": {
+        "name": "Чары для перчаток: улучшенное снятие шкур",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам чары, повышающие навык снятия шкур на 10."
+      }
+    },
+    "1248636": {
+      "en": {
+        "name": "Enchant 2H Weapon - Mighty Healing Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34."
+      },
+      "ru": {
+        "name": "Enchant 2H Weapon - Mighty Healing Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя постоянные чары, увеличивающие силу исцеления максимум на 100, а наносимый урон максимум на 34 ед."
+      }
+    },
+    "1248640": {
+      "en": {
+        "name": "Enchant Gloves - Superior Strength",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to increase Strength by 15."
+      },
+      "ru": {
+        "name": "Чары для перчаток: высшая сила",
+        "icon": "inv_enchant_formulasuperior_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам постоянные чары, повышающие силу на 15."
+      }
+    },
+    "1248757": {
+      "en": {
+        "name": "Enchant Weapon - Insight",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec."
+      },
+      "ru": {
+        "name": "Чары для оружия: озарение",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к оружию ближнего боя чары, с некоторой вероятностью дающие эффект \"Озарение\" при применении заклинания. \"Озарение\" повышает дух на 100% на 10 сек."
+      }
+    },
+    "1248760": {
+      "en": {
+        "name": "Enchant Weapon - Recovery",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec."
+      },
+      "ru": {
+        "name": "Чары для оружия: восстановление",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к оружию ближнего боя постоянные чары, которые при парировании вашей атаки или уклонения от нее дают вам эффект \"Восстановление\", восполняющий 5% максимального запаса здоровья. Эффект срабатывает не чаще чем раз в 10 сек."
+      }
+    },
+    "1248805": {
+      "en": {
+        "name": "Enchant Weapon - Revelation",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases."
+      },
+      "ru": {
+        "name": "Чары для оружия: откровение",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к оружию ближнего боя чары, которые при некритическом попадании ваших заклинаний прямого действия с некоторой вероятностью дают эффект \"Откровение\", повышающий вероятность критического удара следующего заклинания прямого действия на 100%. Чем выше ваша вероятность критического удара, тем ниже вероятность срабатывания \"Откровения\"."
+      }
+    },
+    "1249019": {
+      "en": {
+        "name": "Enchant Necklace - Strength",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a necklace to increase Strength by 5."
+      },
+      "ru": {
+        "name": "Чары для ожерелья: сила",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к ожерелью постоянные чары, повышающие силу на 5."
+      }
+    },
+    "1249057": {
+      "en": {
+        "name": "Enchant Necklace - Spell Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a necklace to increase spell damage and healing by up to 6."
+      },
+      "ru": {
+        "name": "Чары для ожерелья: сила заклинаний",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к ожерелью постоянные чары, увеличивающие урон от заклинаний и силу исцеления максимум на 6 ед."
+      }
+    },
+    "1249058": {
+      "en": {
+        "name": "Enchant Necklace - Healing Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4."
+      },
+      "ru": {
+        "name": "Чары для ожерелья: целительная сила",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к ожерелью постоянные чары, увеличивающие силу исцеления максимум на 11, а урон от заклинаний – максимум на 4 ед."
+      }
+    },
+    "1249059": {
+      "en": {
+        "name": "Enchant Necklace - Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a necklace to increase Agility by 5."
+      },
+      "ru": {
+        "name": "Чары для ожерелья: ловкость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к ожерелью постоянные чары, повышающие ловкость на 5."
+      }
+    },
+    "1294054": {
+      "en": {
+        "name": "Enchant Gloves - Lotus Claw",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal."
+      },
+      "ru": {
+        "name": "Чары для перчаток: лотосовый коготь",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам постоянные чары, позволяющие с низкой вероятностью получить лотос смерти при сборе любого вида трав на Хиджале."
+      }
+    },
+    "1328948": {
+      "en": {
+        "name": "Enchant Boots - Speed",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant boots to increase movement speed by 8%."
+      },
+      "ru": {
+        "name": "Чары для обуви: скорость передвижения",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к обуви постоянные чары, повышающие скорость передвижения на 8%."
+      }
+    }
+  },
+  "item": {
+    "2775": {
+      "en": {
+        "name": "Silver Ore",
+        "icon": "inv_stone_16",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Серебряная руда",
+        "icon": "inv_stone_16",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "3829": {
+      "en": {
+        "name": "Frost Oil",
+        "icon": "inv_potion_20",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Масло льда",
+        "icon": "inv_potion_20",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "6037": {
+      "en": {
+        "name": "Truesilver Bar",
+        "icon": "inv_ingot_08",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Слиток истинного серебра",
+        "icon": "inv_ingot_08",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "6370": {
+      "en": {
+        "name": "Blackmouth Oil",
+        "icon": "inv_drink_12",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Масло черноротика",
+        "icon": "inv_drink_12",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "6371": {
+      "en": {
+        "name": "Fire Oil",
+        "icon": "inv_potion_38",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Зажигательное масло",
+        "icon": "inv_potion_38",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "7067": {
+      "en": {
+        "name": "Elemental Earth",
+        "icon": "inv_ore_iron_01",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Первородная земля",
+        "icon": "inv_ore_iron_01",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "7068": {
+      "en": {
+        "name": "Elemental Fire",
+        "icon": "spell_fire_fire",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Первородный огонь",
+        "icon": "spell_fire_fire",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "7076": {
+      "ru": {
+        "name": "Субстанция Земли",
+        "icon": "spell_nature_strengthofearthtotem02",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Essence of Earth",
+        "icon": "spell_nature_strengthofearthtotem02",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "7078": {
+      "ru": {
+        "name": "Субстанция Огня",
+        "icon": "spell_fire_volcano",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Essence of Fire",
+        "icon": "spell_fire_volcano",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "7080": {
+      "en": {
+        "name": "Essence of Water",
+        "icon": "spell_nature_acid_01",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Субстанция Воды",
+        "icon": "spell_nature_acid_01",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "7082": {
+      "en": {
+        "name": "Essence of Air",
+        "icon": "spell_nature_earthbind",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Субстанция Воздуха",
+        "icon": "spell_nature_earthbind",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "7392": {
+      "en": {
+        "name": "Green Whelp Scale",
+        "icon": "inv_misc_monsterscales_12",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Чешуя зеленого дракончика",
+        "icon": "inv_misc_monsterscales_12",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "7909": {
+      "en": {
+        "name": "Aquamarine",
+        "icon": "inv_misc_gem_crystal_02",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Аквамарин",
+        "icon": "inv_misc_gem_crystal_02",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "8153": {
+      "en": {
+        "name": "Wildvine",
+        "icon": "inv_misc_herb_03",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Дикая лоза",
+        "icon": "inv_misc_herb_03",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "8831": {
+      "en": {
+        "name": "Purple Lotus",
+        "icon": "inv_misc_herb_17",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Лиловый лотос",
+        "icon": "inv_misc_herb_17",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "9224": {
+      "en": {
+        "name": "Potion of Demon Slaying",
+        "icon": "inv_potion_27",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Зелье истребления демонов",
+        "icon": "inv_potion_27",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "10938": {
+      "en": {
+        "name": "Lesser Magic Essence",
+        "icon": "inv_enchant_essencemagicsmall",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малая магическая субстанция",
+        "icon": "inv_enchant_essencemagicsmall",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "10940": {
+      "en": {
+        "name": "Strange Dust",
+        "icon": "inv_enchant_duststrange",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Странная пыль",
+        "icon": "inv_enchant_duststrange",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "10978": {
+      "ru": {
+        "name": "Малый мерцающий осколок",
+        "icon": "inv_enchant_shardglimmeringsmall",
+        "quality": 3,
+        "desc": null
+      },
+      "en": {
+        "name": "Small Glimmering Shard",
+        "icon": "inv_enchant_shardglimmeringsmall",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "10998": {
+      "en": {
+        "name": "Lesser Astral Essence",
+        "icon": "inv_enchant_essenceastralsmall",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малая астральная субстанция",
+        "icon": "inv_enchant_essenceastralsmall",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11082": {
+      "en": {
+        "name": "Greater Astral Essence",
+        "icon": "inv_enchant_essenceastrallarge",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Великая астральная субстанция",
+        "icon": "inv_enchant_essenceastrallarge",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11083": {
+      "en": {
+        "name": "Soul Dust",
+        "icon": "inv_enchant_dustsoul",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Пыль духа",
+        "icon": "inv_enchant_dustsoul",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "11084": {
+      "en": {
+        "name": "Large Glimmering Shard",
+        "icon": "inv_enchant_shardglimmeringlarge",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Большой мерцающий осколок",
+        "icon": "inv_enchant_shardglimmeringlarge",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "11134": {
+      "en": {
+        "name": "Lesser Mystic Essence",
+        "icon": "inv_enchant_essencemysticalsmall",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малая таинственная субстанция",
+        "icon": "inv_enchant_essencemysticalsmall",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11135": {
+      "en": {
+        "name": "Greater Mystic Essence",
+        "icon": "inv_enchant_essencemysticallarge",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Великая таинственная субстанция",
+        "icon": "inv_enchant_essencemysticallarge",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11137": {
+      "ru": {
+        "name": "Пыль провидения",
+        "icon": "inv_enchant_dustvision",
+        "quality": 1,
+        "desc": null
+      },
+      "en": {
+        "name": "Vision Dust",
+        "icon": "inv_enchant_dustvision",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "11138": {
+      "en": {
+        "name": "Small Glowing Shard",
+        "icon": "inv_enchant_shardglowingsmall",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малый светящийся осколок",
+        "icon": "inv_enchant_shardglowingsmall",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "11139": {
+      "en": {
+        "name": "Large Glowing Shard",
+        "icon": "inv_enchant_shardglowinglarge",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Большой светящийся осколок",
+        "icon": "inv_enchant_shardglowinglarge",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "11174": {
+      "en": {
+        "name": "Lesser Nether Essence",
+        "icon": "inv_enchant_essencenethersmall",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малая субстанция Пустоты",
+        "icon": "inv_enchant_essencenethersmall",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11175": {
+      "en": {
+        "name": "Greater Nether Essence",
+        "icon": "inv_enchant_essencenetherlarge",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Великая субстанция Пустоты",
+        "icon": "inv_enchant_essencenetherlarge",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "11176": {
+      "ru": {
+        "name": "Сонная пыль",
+        "icon": "inv_enchant_dustdream",
+        "quality": 1,
+        "desc": null
+      },
+      "en": {
+        "name": "Dream Dust",
+        "icon": "inv_enchant_dustdream",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "11177": {
+      "en": {
+        "name": "Small Radiant Shard",
+        "icon": "inv_enchant_shardradientsmall",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малый светозарный осколок",
+        "icon": "inv_enchant_shardradientsmall",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "11178": {
+      "en": {
+        "name": "Large Radiant Shard",
+        "icon": "inv_enchant_shardradientlarge",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Большой светозарный осколок",
+        "icon": "inv_enchant_shardradientlarge",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "12361": {
+      "en": {
+        "name": "Blue Sapphire",
+        "icon": "inv_misc_gem_sapphire_02",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Синий сапфир",
+        "icon": "inv_misc_gem_sapphire_02",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "12735": {
+      "en": {
+        "name": "Frayed Abomination Stitching",
+        "icon": "inv_misc_pelt_boar_ruin_03",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Истлевшая шовная нить поганища",
+        "icon": "inv_misc_pelt_boar_ruin_03",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "12808": {
+      "en": {
+        "name": "Essence of Undeath",
+        "icon": "spell_shadow_shadetruesight",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Субстанция Нежити",
+        "icon": "spell_shadow_shadetruesight",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "12811": {
+      "en": {
+        "name": "Righteous Orb",
+        "icon": "inv_misc_gem_pearl_03",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Сфера Праведности",
+        "icon": "inv_misc_gem_pearl_03",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "12938": {
+      "en": {
+        "name": "Blood of Heroes",
+        "icon": "inv_potion_33",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Кровь героев",
+        "icon": "inv_potion_33",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "13180": {
+      "en": {
+        "name": "Stratholme Holy Water",
+        "icon": "inv_potion_75",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Святая вода Стратхольма",
+        "icon": "inv_potion_75",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "14343": {
+      "en": {
+        "name": "Small Brilliant Shard",
+        "icon": "inv_enchant_shardbrilliantsmall",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малый сверкающий осколок",
+        "icon": "inv_enchant_shardbrilliantsmall",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "14344": {
+      "en": {
+        "name": "Large Brilliant Shard",
+        "icon": "inv_enchant_shardbrilliantlarge",
+        "quality": 3,
+        "desc": null
+      },
+      "ru": {
+        "name": "Большой сверкающий осколок",
+        "icon": "inv_enchant_shardbrilliantlarge",
+        "quality": 3,
+        "desc": null
+      }
+    },
+    "15407": {
+      "en": {
+        "name": "Cured Rugged Hide",
+        "icon": "inv_misc_pelt_bear_03",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Обработанная грубая шкура",
+        "icon": "inv_misc_pelt_bear_03",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "16202": {
+      "ru": {
+        "name": "Малая вечная субстанция",
+        "icon": "inv_enchant_essenceeternalsmall",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Lesser Eternal Essence",
+        "icon": "inv_enchant_essenceeternalsmall",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "16203": {
+      "en": {
+        "name": "Greater Eternal Essence",
+        "icon": "inv_enchant_essenceeternallarge",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Великая Вечная субстанция",
+        "icon": "inv_enchant_essenceeternallarge",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "16204": {
+      "en": {
+        "name": "Illusion Dust",
+        "icon": "inv_enchant_dustillusion",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Пыль иллюзий",
+        "icon": "inv_enchant_dustillusion",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "20725": {
+      "en": {
+        "name": "Nexus Crystal",
+        "icon": "inv_enchant_shardnexuslarge",
+        "quality": 4,
+        "desc": null
+      },
+      "ru": {
+        "name": "Кристалл-источник",
+        "icon": "inv_enchant_shardnexuslarge",
+        "quality": 4,
+        "desc": null
+      }
+    },
+    "247786": {
+      "en": {
+        "name": "Mote of Magic",
+        "icon": "inv_elemental_mote_mana",
+        "quality": 1,
+        "desc": null
+      },
+      "ru": {
+        "name": "Частица магии",
+        "icon": "inv_elemental_mote_mana",
+        "quality": 1,
+        "desc": null
+      }
+    },
+    "248819": {
+      "en": {
+        "name": "Fel Crystal",
+        "icon": "inv_misc_uncutgemnormal1",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Кристалл Скверны",
+        "icon": "inv_misc_uncutgemnormal1",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "248820": {
+      "en": {
+        "name": "Torbernite",
+        "icon": "inv_jewelcrafting_gem_34",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Торбернит",
+        "icon": "inv_jewelcrafting_gem_34",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "248822": {
+      "en": {
+        "name": "Death Lotus",
+        "icon": "inv_nulllotus_void",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Лотос смерти",
+        "icon": "inv_nulllotus_void",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249274": {
+      "en": {
+        "name": "Stranglevine",
+        "icon": "inv_herbalism_70_nightmaredreamleaf",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Змеелоза",
+        "icon": "inv_herbalism_70_nightmaredreamleaf",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249391": {
+      "en": {
+        "name": "Pyrite",
+        "icon": "inv_ore_pyrite_nugget",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Колчедан",
+        "icon": "inv_ore_pyrite_nugget",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249399": {
+      "en": {
+        "name": "Frilled Lichen",
+        "icon": "inv_misc_food_109_honeylichen",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Кудрявый лишайник",
+        "icon": "inv_misc_food_109_honeylichen",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249409": {
+      "en": {
+        "name": "Cerulean Dye",
+        "icon": "inv_inscription_inkcerulean01",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Небесно-голубая краска",
+        "icon": "inv_inscription_inkcerulean01",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249410": {
+      "ru": {
+        "name": "Серная кислота",
+        "icon": "trade_alchemy",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Sulfuric Acid",
+        "icon": "trade_alchemy",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249424": {
+      "ru": {
+        "name": "Розовая шляпка",
+        "icon": "inv_misc_herb_talandrasrose",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Rosecap",
+        "icon": "inv_misc_herb_talandrasrose",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249425": {
+      "en": {
+        "name": "Bauxite",
+        "icon": "inv_ore_manticytenugget",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Боксит",
+        "icon": "inv_ore_manticytenugget",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249430": {
+      "en": {
+        "name": "Magenta Dye",
+        "icon": "inv_inscription_inkpurple02",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Малиновая краска",
+        "icon": "inv_inscription_inkpurple02",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "249726": {
+      "ru": {
+        "name": "Слиток азеротия",
+        "icon": "inv_ingot_livingsteel",
+        "quality": 2,
+        "desc": null
+      },
+      "en": {
+        "name": "Azerothium Bar",
+        "icon": "inv_ingot_livingsteel",
+        "quality": 2,
+        "desc": null
+      }
+    }
+  }
+}

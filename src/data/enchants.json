@@ -1,0 +1,4217 @@
+{
+  "enchants": [
+    {
+      "id": 7418,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Inferior Stamina",
+        "ru": "Чары для наручей: низшая выносливость"
+      },
+      "short": {
+        "en": "Inferior Stamina",
+        "ru": "Низшая выносливость"
+      },
+      "effect": {
+        "en": "+2 Stamina",
+        "ru": "Выносливость +2"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to increase the Stamina of the wearer by 2.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 2."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 247786,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 34,
+        "en": 44
+      }
+    },
+    {
+      "id": 7420,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Inferior Stamina",
+        "ru": "Чары для нагрудника: низшая выносливость"
+      },
+      "short": {
+        "en": "Inferior Stamina",
+        "ru": "Низшая выносливость"
+      },
+      "effect": {
+        "en": "+2 Stamina",
+        "ru": "Выносливость +2"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 2.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 2."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 22,
+        "en": 28
+      }
+    },
+    {
+      "id": 7426,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Minor Absorption",
+        "ru": "Чары для нагрудника: малое поглощение"
+      },
+      "short": {
+        "en": "Minor Absorption",
+        "ru": "Малое поглощение"
+      },
+      "effect": {
+        "en": "Has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+        "ru": "С вероятностью 2% поглощают 10 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      },
+      "desc": {
+        "en": "Enchant a piece of chest armor so it has a 2% chance per hit of giving you 10 points of damage absorption. Cannot occur more often than once every 5 sec.",
+        "ru": "Применяет к нагруднику чары, с вероятностью 2% поглощающие 10 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10938,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 28,
+        "en": 15
+      }
+    },
+    {
+      "id": 7428,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Minor Deflect",
+        "ru": "Чары для браслетов: малое отражение"
+      },
+      "short": {
+        "en": "Minor Deflect",
+        "ru": "Малое отражение"
+      },
+      "effect": {
+        "en": "+3 Defense",
+        "ru": "Навык защиты +3"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers so that the defense skill of the wearer is increased by 3.",
+        "ru": "Применяет к наручам чары, повышающие навык защиты на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10938,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 43,
+        "en": 31
+      }
+    },
+    {
+      "id": 7443,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Minor Intellect",
+        "ru": "Чары для нагрудника: слабый интеллект"
+      },
+      "short": {
+        "en": "Minor Intellect",
+        "ru": "Слабый интеллект"
+      },
+      "effect": {
+        "en": "+2 Intellect",
+        "ru": "Интеллект +2"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor so that it increases the Intellect of the wearer by 2.",
+        "ru": "Применяет к нагруднику чары, повышающие интеллект на 2."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10938,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 26,
+        "en": 22
+      }
+    },
+    {
+      "id": 7454,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Minor Resistance",
+        "ru": "Чары для плаща: малое сопротивление магии"
+      },
+      "short": {
+        "en": "Minor Resistance",
+        "ru": "Малое сопротивление магии"
+      },
+      "effect": {
+        "en": "+2 All resistances",
+        "ru": "Сопротивление всем школам магии +2"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak so that it increases the resistance to all schools of magic by 2.",
+        "ru": "Применяет к плащу чары, повышающие сопротивление всем школам магии на 2."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10938,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 11,
+        "en": 7
+      }
+    },
+    {
+      "id": 7457,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Minor Stamina",
+        "ru": "Чары для браслетов: малая выносливость"
+      },
+      "short": {
+        "en": "Minor Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+3 Stamina",
+        "ru": "Выносливость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers so they increase the wearer's Stamina by 3.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 33,
+        "en": 43
+      }
+    },
+    {
+      "id": 7745,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Minor Impact",
+        "ru": "Чары для двуручного оружия: малый импульс"
+      },
+      "short": {
+        "en": "Minor Impact",
+        "ru": "Малый импульс"
+      },
+      "effect": {
+        "en": "+4 Damage",
+        "ru": "Урон +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-Handed Melee Weapon to do 4 additional points of damage.",
+        "ru": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 4 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10978,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 95,
+        "en": 90
+      }
+    },
+    {
+      "id": 7748,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Lesser Stamina",
+        "ru": "Чары для нагрудника: малая выносливость"
+      },
+      "short": {
+        "en": "Lesser Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+3 Stamina",
+        "ru": "Выносливость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor so that it increases the Stamina of the wearer by 3.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10938,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 21,
+        "en": 27
+      }
+    },
+    {
+      "id": 7771,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Minor Protection",
+        "ru": "Чары для плаща: слабая броня"
+      },
+      "short": {
+        "en": "Minor Protection",
+        "ru": "Слабая броня"
+      },
+      "effect": {
+        "en": "+10 Armor",
+        "ru": "Броня +10"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to increase armor by 10.",
+        "ru": "Применяет к плащу чары, укрепляющие броню на 10."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 7,
+        "en": 11
+      }
+    },
+    {
+      "id": 7779,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Minor Agility",
+        "ru": "Чары для браслетов: малая ловкость"
+      },
+      "short": {
+        "en": "Minor Agility",
+        "ru": "Малая ловкость"
+      },
+      "effect": {
+        "en": "+3 Agility",
+        "ru": "Ловкость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers so they increase the wearer's Agility by 3.",
+        "ru": "Применяет к наручам чары, повышающие ловкость на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10938,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 40,
+        "en": 29
+      }
+    },
+    {
+      "id": 7788,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Minor Striking",
+        "ru": "Чары для оружия: малый разящий удар"
+      },
+      "short": {
+        "en": "Minor Striking",
+        "ru": "Малый разящий удар"
+      },
+      "effect": {
+        "en": "+1 Damage",
+        "ru": "Урон +1"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 1 additional point of damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 1 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10938,
+          "qty": 1
+        },
+        {
+          "item": 10978,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 83,
+        "en": 77
+      }
+    },
+    {
+      "id": 7793,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Lesser Intellect",
+        "ru": "Чары для двуручного оружия: малый интеллект"
+      },
+      "short": {
+        "en": "Lesser Intellect",
+        "ru": "Малый интеллект"
+      },
+      "effect": {
+        "en": "+5 Intellect",
+        "ru": "Интеллект +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-Handed Melee Weapon to add 5 to Intellect.",
+        "ru": "Применяет к двуручному оружию ближнего боя чары, повышающие интеллект на 5."
+      },
+      "icon": "inv_misc_note_01",
+      "reagents": [
+        {
+          "item": 10938,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 87,
+        "en": 93
+      }
+    },
+    {
+      "id": 7857,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Stamina",
+        "ru": "Чары для нагрудника: выносливость"
+      },
+      "short": {
+        "en": "Stamina",
+        "ru": "Выносливость"
+      },
+      "effect": {
+        "en": "+4 Stamina",
+        "ru": "Выносливость +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to increase the Stamina of the wearer by 4.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 4."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 2
+        },
+        {
+          "item": 10998,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 20,
+        "en": 26
+      }
+    },
+    {
+      "id": 7859,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Lesser Spirit",
+        "ru": "Чары для браслета: малый дух"
+      },
+      "short": {
+        "en": "Lesser Spirit",
+        "ru": "Малый дух"
+      },
+      "effect": {
+        "en": "+4 Spirit",
+        "ru": "Дух +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a bracer so it increases the wearer's Spirit by 4.",
+        "ru": "Применяет к наручам чары, повышающие дух на 4."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10998,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 37,
+        "en": 38
+      }
+    },
+    {
+      "id": 7861,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Lesser Fire Resistance",
+        "ru": "Чары для плаща: малое сопротивление огню"
+      },
+      "short": {
+        "en": "Lesser Fire Resistance",
+        "ru": "Малое сопротивление огню"
+      },
+      "effect": {
+        "en": "+10 Fire Resistance",
+        "ru": "Сопротивление огню +10"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak so that it increases resistance to fire by 10.",
+        "ru": "Применяет к плащу чары, повышающие сопротивление огню на 10."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 6371,
+          "qty": 1
+        },
+        {
+          "item": 10998,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 13,
+        "en": 13
+      }
+    },
+    {
+      "id": 7863,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Minor Stamina",
+        "ru": "Чары для обуви: малая выносливость"
+      },
+      "short": {
+        "en": "Minor Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+3 Stamina",
+        "ru": "Выносливость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a pair of boots so they increase the wearer's Stamina by 3.",
+        "ru": "Применяет к обуви чары, повышающие выносливость на 3."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 63,
+        "en": 70
+      }
+    },
+    {
+      "id": 7867,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Minor Agility",
+        "ru": "Чары для обуви: малая ловкость"
+      },
+      "short": {
+        "en": "Minor Agility",
+        "ru": "Малая ловкость"
+      },
+      "effect": {
+        "en": "+3 Agility",
+        "ru": "Ловкость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a pair of boots so they increase the wearer's Agility by 3.",
+        "ru": "Применяет к обуви чары, повышающие ловкость на 3."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 3
+        },
+        {
+          "item": 10998,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 68,
+        "en": 63
+      }
+    },
+    {
+      "id": 13378,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Minor Stamina",
+        "ru": "Чары для щита: малая выносливость"
+      },
+      "short": {
+        "en": "Minor Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+3 Stamina",
+        "ru": "Выносливость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield so that it increases the Stamina of the bearer by 3.",
+        "ru": "Применяет к щиту чары, повышающие выносливость на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10998,
+          "qty": 1
+        },
+        {
+          "item": 10940,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 99,
+        "en": 103
+      }
+    },
+    {
+      "id": 13421,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Lesser Protection",
+        "ru": "Чары для плаща: малая защита"
+      },
+      "short": {
+        "en": "Lesser Protection",
+        "ru": "Малая защита"
+      },
+      "effect": {
+        "en": "+20 Armor",
+        "ru": "Броня +20"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to increase armor by 20.",
+        "ru": "Применяет к плащу чары, укрепляющие броню на 20."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 3
+        },
+        {
+          "item": 10978,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 6,
+        "en": 10
+      }
+    },
+    {
+      "id": 13464,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Lesser Protection",
+        "ru": "Чары для плаща: малая защита"
+      },
+      "short": {
+        "en": "Lesser Protection",
+        "ru": "Малая защита"
+      },
+      "effect": {
+        "en": "+30 Armor",
+        "ru": "Броня +30"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to increase its armor by 30.",
+        "ru": "Наложение на щит чар, усиливающих броню на 30 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10978,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 96,
+        "en": 96
+      }
+    },
+    {
+      "id": 13485,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Lesser Spirit",
+        "ru": "Чары для щита: малый дух"
+      },
+      "short": {
+        "en": "Lesser Spirit",
+        "ru": "Малый дух"
+      },
+      "effect": {
+        "en": "+3 Spirit",
+        "ru": "Дух +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give 3 spirit.",
+        "ru": "Наложение на щит чар, повышающих дух на 3 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10998,
+          "qty": 1
+        },
+        {
+          "item": 10940,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 102,
+        "en": 100
+      }
+    },
+    {
+      "id": 13501,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Lesser Stamina",
+        "ru": "Чары для браслетов: малая выносливость"
+      },
+      "short": {
+        "en": "Lesser Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+4 Stamina",
+        "ru": "Выносливость +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a bracer so it increases the wearer's Stamina by 4.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 4."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 32,
+        "en": 42
+      }
+    },
+    {
+      "id": 13503,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Lesser Striking",
+        "ru": "Чары для оружия: малый разящий удар"
+      },
+      "short": {
+        "en": "Lesser Striking",
+        "ru": "Малый разящий удар"
+      },
+      "effect": {
+        "en": "+2 Damage",
+        "ru": "Урон +2"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 2 additional points of damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 2 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 1
+        },
+        {
+          "item": 11084,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 82,
+        "en": 76
+      }
+    },
+    {
+      "id": 13529,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Lesser Impact",
+        "ru": "Чары для двуручного оружия: малый импульс"
+      },
+      "short": {
+        "en": "Lesser Impact",
+        "ru": "Малый импульс"
+      },
+      "effect": {
+        "en": "+5 Damage",
+        "ru": "Урон +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-handed Melee Weapon to do 5 additional points of damage.",
+        "ru": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 5 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 1
+        },
+        {
+          "item": 11084,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 94,
+        "en": 89
+      }
+    },
+    {
+      "id": 13538,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Lesser Absorption",
+        "ru": "Чары для нагрудника: малое поглощение"
+      },
+      "short": {
+        "en": "Lesser Absorption",
+        "ru": "Малое поглощение"
+      },
+      "effect": {
+        "en": "Has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
+        "ru": "С вероятностью 5% поглощают 25 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      },
+      "desc": {
+        "en": "Enchant a piece of chest armor so it has a 5% chance per hit of giving you 25 points of damage absorption. Cannot occur more often than once every 5 sec.",
+        "ru": "Применяет к нагруднику чары, с вероятностью 5% поглощающие 25 ед. урона при получении удара. Срабатывает не чаще раза в 5 сек."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 1
+        },
+        {
+          "item": 10998,
+          "qty": 1
+        },
+        {
+          "item": 11084,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 27,
+        "en": 14
+      }
+    },
+    {
+      "id": 13607,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Intellect",
+        "ru": "Чары для нагрудника: интеллект"
+      },
+      "short": {
+        "en": "Intellect",
+        "ru": "Интеллект"
+      },
+      "effect": {
+        "en": "+4 Intellect",
+        "ru": "Интеллект +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to increase the Intellect of the wearer by 4.",
+        "ru": "Применяет к нагруднику чары, повышающие интеллект на 4."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11082,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 25,
+        "en": 21
+      }
+    },
+    {
+      "id": 13620,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Fishing",
+        "ru": "Чары для перчаток: рыбная ловля"
+      },
+      "short": {
+        "en": "Fishing",
+        "ru": "Рыбная ловля"
+      },
+      "effect": {
+        "en": "+2 Fishing skill",
+        "ru": "Навык «Рыбная ловля» +2"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +2 fishing skill.",
+        "ru": "Наложение на перчатки чар, повышающих навык \"Рыбная ловля\" на 2 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 1
+        },
+        {
+          "item": 6370,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 51,
+        "en": 51
+      }
+    },
+    {
+      "id": 13622,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Lesser Intellect",
+        "ru": "Чары для браслетов: малый интеллект"
+      },
+      "short": {
+        "en": "Lesser Intellect",
+        "ru": "Малый интеллект"
+      },
+      "effect": {
+        "en": "+3 Intellect",
+        "ru": "Интеллект +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a bracer so it increases the wearer's Intellect by 3.",
+        "ru": "Применяет к наручам чары, повышающие интеллект на 3."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11082,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 39,
+        "en": 33
+      }
+    },
+    {
+      "id": 13626,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Minor Stats",
+        "ru": "Чары для нагрудника: слабое повышение характеристик"
+      },
+      "short": {
+        "en": "Minor Stats",
+        "ru": "Слабое повышение характеристик"
+      },
+      "effect": {
+        "en": "+1 All stats",
+        "ru": "Все характеристики +1"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to grant +1 to all stats.",
+        "ru": "Применяет к нагруднику чары, повышающие все характеристики на 1."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 10998,
+          "qty": 1
+        },
+        {
+          "item": 11083,
+          "qty": 1
+        },
+        {
+          "item": 11084,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 16,
+        "en": 18
+      }
+    },
+    {
+      "id": 13631,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Lesser Stamina",
+        "ru": "Чары для щита: малая выносливость"
+      },
+      "short": {
+        "en": "Lesser Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+5 Stamina",
+        "ru": "Выносливость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give 5 Stamina.",
+        "ru": "Применяет к щиту чары, повышающие выносливость на 5."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11134,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 98,
+        "en": 102
+      }
+    },
+    {
+      "id": 13635,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Defense",
+        "ru": "Чары для плаща: защита III"
+      },
+      "short": {
+        "en": "Defense",
+        "ru": "Защита III"
+      },
+      "effect": {
+        "en": "+30 Armor",
+        "ru": "Броня +30"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to give 30 additional armor.",
+        "ru": "Применяет к плащу постоянные чары, укрепляющие броню на 30."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11138,
+          "qty": 1
+        },
+        {
+          "item": 11083,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 5,
+        "en": 9
+      }
+    },
+    {
+      "id": 13637,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Lesser Agility",
+        "ru": "Чары для обуви: малая ловкость"
+      },
+      "short": {
+        "en": "Lesser Agility",
+        "ru": "Малая ловкость"
+      },
+      "effect": {
+        "en": "+4 Agility",
+        "ru": "Ловкость +4"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +4 Agility.",
+        "ru": "Применяет к обуви чары, повышающие ловкость на 4."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 67,
+        "en": 62
+      }
+    },
+    {
+      "id": 13640,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Greater Stamina",
+        "ru": "Чары для нагрудника: большая выносливость"
+      },
+      "short": {
+        "en": "Greater Stamina",
+        "ru": "Большая выносливость"
+      },
+      "effect": {
+        "en": "+6 Stamina",
+        "ru": "Выносливость +6"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to give +6 Stamina.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 6."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 19,
+        "en": 25
+      }
+    },
+    {
+      "id": 13642,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Spirit",
+        "ru": "Чары для браслетов: дух III"
+      },
+      "short": {
+        "en": "Spirit",
+        "ru": "Дух III"
+      },
+      "effect": {
+        "en": "+5 Spirit",
+        "ru": "Дух +5"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +5 Spirit.",
+        "ru": "Применяет к наручам чары, повышающие дух на 5."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11134,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 36,
+        "en": 37
+      }
+    },
+    {
+      "id": 13644,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Lesser Stamina",
+        "ru": "Чары для обуви: малая выносливость"
+      },
+      "short": {
+        "en": "Lesser Stamina",
+        "ru": "Малая выносливость"
+      },
+      "effect": {
+        "en": "+4 Stamina",
+        "ru": "Выносливость +4"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +4 Stamina.",
+        "ru": "Применяет к обуви чары, повышающие выносливость на 4."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 62,
+        "en": 69
+      }
+    },
+    {
+      "id": 13648,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Stamina",
+        "ru": "Чары для браслетов: выносливость III"
+      },
+      "short": {
+        "en": "Stamina",
+        "ru": "Выносливость III"
+      },
+      "effect": {
+        "en": "+5 Stamina",
+        "ru": "Выносливость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +5 Stamina.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 5."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 3
+        }
+      ],
+      "order": {
+        "ru": 31,
+        "en": 41
+      }
+    },
+    {
+      "id": 13655,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Lesser Elemental Slayer",
+        "ru": "Чары для оружия: малый убийца элементалей"
+      },
+      "short": {
+        "en": "Lesser Elemental Slayer",
+        "ru": "Малый убийца элементалей"
+      },
+      "effect": {
+        "en": "+6 Damage against Elementals",
+        "ru": "Урон по элементалям +6"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый элементалям урон на 6 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 7067,
+          "qty": 1
+        },
+        {
+          "item": 11138,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 84,
+        "en": 78
+      }
+    },
+    {
+      "id": 13657,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Fire Resistance",
+        "ru": "Чары для плаща: сопротивление огню"
+      },
+      "short": {
+        "en": "Fire Resistance",
+        "ru": "Сопротивление огню"
+      },
+      "effect": {
+        "en": "+12 Fire Resistance",
+        "ru": "Сопротивление огню +12"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to give 12 Fire Resistance.",
+        "ru": "Применяет к плащу чары, повышающие сопротивление огню на 12."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11134,
+          "qty": 1
+        },
+        {
+          "item": 7068,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 12,
+        "en": 12
+      }
+    },
+    {
+      "id": 13659,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Spirit",
+        "ru": "Чары для щита: дух"
+      },
+      "short": {
+        "en": "Spirit",
+        "ru": "Дух"
+      },
+      "effect": {
+        "en": "+5 Spirit",
+        "ru": "Дух +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give 5 Spirit.",
+        "ru": "Наложение на щит чар, повышающих дух на 5 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11134,
+          "qty": 1
+        },
+        {
+          "item": 11137,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 101,
+        "en": 99
+      }
+    },
+    {
+      "id": 13661,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Strength",
+        "ru": "Чары для браслетов: сила III"
+      },
+      "short": {
+        "en": "Strength",
+        "ru": "Сила III"
+      },
+      "effect": {
+        "en": "+5 Strength",
+        "ru": "Сила +5"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +5 Strength.",
+        "ru": "Применяет к наручам чары, повышающие силу на 5."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 46,
+        "en": 47
+      }
+    },
+    {
+      "id": 13663,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Greater Intellect",
+        "ru": "Чары для нагрудника: сильный интеллект"
+      },
+      "short": {
+        "en": "Greater Intellect",
+        "ru": "Сильный интеллект"
+      },
+      "effect": {
+        "en": "+6 Intellect",
+        "ru": "Интеллект +6"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to give +6 Intellect.",
+        "ru": "Применяет к нагруднику чары, повышающие интеллект на 6."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11134,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 24,
+        "en": 20
+      }
+    },
+    {
+      "id": 13693,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Striking",
+        "ru": "Чары для оружия: удар III"
+      },
+      "short": {
+        "en": "Striking",
+        "ru": "Удар III"
+      },
+      "effect": {
+        "en": "+3 Damage",
+        "ru": "Урон +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 3 additional points of damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 3 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11135,
+          "qty": 1
+        },
+        {
+          "item": 11139,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 81,
+        "en": 75
+      }
+    },
+    {
+      "id": 13695,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Impact",
+        "ru": "Чары для двуручного оружия: импульс III"
+      },
+      "short": {
+        "en": "Impact",
+        "ru": "Импульс III"
+      },
+      "effect": {
+        "en": "+6 Damage",
+        "ru": "Урон +6"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-handed Melee Weapon to do 6 additional points of damage.",
+        "ru": "Применяет к двуручному оружию ближнего боя чары, увеличивающие наносимый урон на 6 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 2
+        },
+        {
+          "item": 11139,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 93,
+        "en": 88
+      }
+    },
+    {
+      "id": 13698,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Skinning",
+        "ru": "Чары для перчаток: снятие шкур"
+      },
+      "short": {
+        "en": "Skinning",
+        "ru": "Снятие шкур"
+      },
+      "effect": {
+        "en": "+5 Skinning skill",
+        "ru": "Навык снятия шкур +5"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +5 skinning skill.",
+        "ru": "Наложение на перчатки чар, повышающих навык снятия шкур на 5 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 1
+        },
+        {
+          "item": 7392,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 54,
+        "en": 56
+      }
+    },
+    {
+      "id": 13700,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Lesser Stats",
+        "ru": "Чары для нагрудника: малые характеристики"
+      },
+      "short": {
+        "en": "Lesser Stats",
+        "ru": "Малые характеристики"
+      },
+      "effect": {
+        "en": "+2 All stats",
+        "ru": "Все характеристики +2"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to grant +2 to all stats.",
+        "ru": "Наложение на нагрудник чар, повышающих все характеристики на 2 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11135,
+          "qty": 1
+        },
+        {
+          "item": 11137,
+          "qty": 1
+        },
+        {
+          "item": 11139,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 15,
+        "en": 17
+      }
+    },
+    {
+      "id": 13746,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Greater Defense",
+        "ru": "Чары для плаща: защита IV"
+      },
+      "short": {
+        "en": "Greater Defense",
+        "ru": "Защита IV"
+      },
+      "effect": {
+        "en": "+60 Armor",
+        "ru": "Броня +60"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to give 60 additional armor.",
+        "ru": "Применяет к плащу постоянные чары, укрепляющие броню на 60."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 4,
+        "en": 8
+      }
+    },
+    {
+      "id": 13794,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Resistance",
+        "ru": "Чары для плаща: сопротивление"
+      },
+      "short": {
+        "en": "Resistance",
+        "ru": "Сопротивление"
+      },
+      "effect": {
+        "en": "+3 All resistances",
+        "ru": "Сопротивление всем видам магии +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to give 3 to all resistances.",
+        "ru": "Наложение на плащ чар, повышающих сопротивление всем видам магии на 3 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 10,
+        "en": 6
+      }
+    },
+    {
+      "id": 13815,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Agility",
+        "ru": "Чары для перчаток: ловкость"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость"
+      },
+      "effect": {
+        "en": "+7 Agility",
+        "ru": "Ловкость +7"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +7 Agility.",
+        "ru": "Применяет к перчаткам чары, повышающие ловкость на 7."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 49,
+        "en": 49
+      }
+    },
+    {
+      "id": 13817,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Stamina",
+        "ru": "Чары для щита: выносливость"
+      },
+      "short": {
+        "en": "Stamina",
+        "ru": "Выносливость"
+      },
+      "effect": {
+        "en": "+7 Stamina",
+        "ru": "Выносливость +7"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give +7 Stamina.",
+        "ru": "Применяет к щиту чары, повышающие выносливость на 7."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 97,
+        "en": 101
+      }
+    },
+    {
+      "id": 13822,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Intellect",
+        "ru": "Чары для браслетов: интеллект III"
+      },
+      "short": {
+        "en": "Intellect",
+        "ru": "Интеллект III"
+      },
+      "effect": {
+        "en": "+5 Intellect",
+        "ru": "Интеллект +5"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +5 Intellect.",
+        "ru": "Применяет к наручам чары, повышающие интеллект на 5."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 38,
+        "en": 32
+      }
+    },
+    {
+      "id": 13836,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Stamina",
+        "ru": "Чары для обуви: выносливость III"
+      },
+      "short": {
+        "en": "Stamina",
+        "ru": "Выносливость III"
+      },
+      "effect": {
+        "en": "+5 Stamina",
+        "ru": "Выносливость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +5 Stamina.",
+        "ru": "Наложение на обувь чар, повышающих выносливость на 5 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 61,
+        "en": 68
+      }
+    },
+    {
+      "id": 13841,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Advanced Mining",
+        "ru": "Чары для перчаток: улучшенное горное дело"
+      },
+      "short": {
+        "en": "Advanced Mining",
+        "ru": "Улучшенное горное дело"
+      },
+      "effect": {
+        "en": "+5 Mining skill",
+        "ru": "Навык горного дела +5"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +5 mining skill.",
+        "ru": "Обучение наложению на перчатки чар, повышающих навык горного дела на 5."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 2
+        },
+        {
+          "item": 6037,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 52,
+        "en": 54
+      }
+    },
+    {
+      "id": 13858,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Superior Stamina",
+        "ru": "Чары для нагрудника: высшая выносливость"
+      },
+      "short": {
+        "en": "Superior Stamina",
+        "ru": "Высшая выносливость"
+      },
+      "effect": {
+        "en": "+8 Stamina",
+        "ru": "Выносливость +8"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to grant +8 Stamina.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 8."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11137,
+          "qty": 3
+        }
+      ],
+      "order": {
+        "ru": 18,
+        "en": 24
+      }
+    },
+    {
+      "id": 13882,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Lesser Agility",
+        "ru": "Чары для плаща: малая ловкость"
+      },
+      "short": {
+        "en": "Lesser Agility",
+        "ru": "Малая ловкость"
+      },
+      "effect": {
+        "en": "+3 Agility",
+        "ru": "Ловкость +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a cloak to give 3 Agility.",
+        "ru": "Наложение на плащ чар, повышающих ловкость на 3 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 9,
+        "en": 5
+      }
+    },
+    {
+      "id": 13887,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Strength",
+        "ru": "Чары для перчаток: сила"
+      },
+      "short": {
+        "en": "Strength",
+        "ru": "Сила"
+      },
+      "effect": {
+        "en": "+7 Strength",
+        "ru": "Сила +7"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +7 Strength.",
+        "ru": "Применяет к перчаткам чары, повышающие силу на 7."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 1
+        },
+        {
+          "item": 11137,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 57,
+        "en": 59
+      }
+    },
+    {
+      "id": 13890,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Minor Speed",
+        "ru": "Чары для обуви: слабая скорость"
+      },
+      "short": {
+        "en": "Minor Speed",
+        "ru": "Слабая скорость"
+      },
+      "effect": {
+        "en": "+4% Movement speed",
+        "ru": "Скорость передвижения +4%"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to increase movement speed by 4%.",
+        "ru": "Применяет к обуви постоянные чары, повышающие скорость передвижения на 4%."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11177,
+          "qty": 1
+        },
+        {
+          "item": 7909,
+          "qty": 1
+        },
+        {
+          "item": 11174,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 70,
+        "en": 65
+      }
+    },
+    {
+      "id": 13898,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Fiery Weapon",
+        "ru": "Чары для оружия - огненное оружие"
+      },
+      "short": {
+        "en": "Fiery Weapon",
+        "ru": "Огненное оружие"
+      },
+      "effect": {
+        "en": "Often strike for 40 additional fire damage.",
+        "ru": "Увеличивают наносимый урон большинства атак на 40 ед. урона от огня."
+      },
+      "desc": {
+        "en": "Permanently enchant a melee weapon to often strike for 40 additional fire damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон большинства атак на 40 ед. урона от огня."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11177,
+          "qty": 2
+        },
+        {
+          "item": 7078,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 73,
+        "en": 80
+      }
+    },
+    {
+      "id": 13905,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Greater Spirit",
+        "ru": "Чары для щита: дух IV"
+      },
+      "short": {
+        "en": "Greater Spirit",
+        "ru": "Дух IV"
+      },
+      "effect": {
+        "en": "+7 Spirit",
+        "ru": "Дух +7"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give +7 Spirit.",
+        "ru": "Наложение на щит чар, повышающих дух на 7 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 2
+        },
+        {
+          "item": 11176,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 100,
+        "en": 98
+      }
+    },
+    {
+      "id": 13915,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Demonslaying",
+        "ru": "Чары для оружия - убийство демонов"
+      },
+      "short": {
+        "en": "Demonslaying",
+        "ru": "Убийство демонов"
+      },
+      "effect": {
+        "en": "Have a chance of stunning and doing heavy damage to demons.",
+        "ru": "Увеличивают вероятность оглушения и увеличенного наносимого демонам урона."
+      },
+      "desc": {
+        "en": "Permanently enchant a melee weapon to have a chance of stunning and doing heavy damage to demons.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих вероятность оглушения и увеличенного наносимого демонам урона."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11177,
+          "qty": 1
+        },
+        {
+          "item": 11176,
+          "qty": 1
+        },
+        {
+          "item": 9224,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 78,
+        "en": 79
+      }
+    },
+    {
+      "id": 13917,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Superior Intellect",
+        "ru": "Чары для нагрудника: высший интеллект"
+      },
+      "short": {
+        "en": "Superior Intellect",
+        "ru": "Высший интеллект"
+      },
+      "effect": {
+        "en": "+8 Intellect",
+        "ru": "Интеллект +8"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to give +8 Intellect.",
+        "ru": "Применяет к нагруднику чары, повышающие интеллект на 8."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 23,
+        "en": 19
+      }
+    },
+    {
+      "id": 13931,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Deflection",
+        "ru": "Чары для браслетов: отражение III"
+      },
+      "short": {
+        "en": "Deflection",
+        "ru": "Отражение III"
+      },
+      "effect": {
+        "en": "+7 Defense",
+        "ru": "Навык защиты +7"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +7 Defense.",
+        "ru": "Применяет к наручам чары, повышающие навык защиты на 7."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11174,
+          "qty": 2
+        },
+        {
+          "item": 11176,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 42,
+        "en": 30
+      }
+    },
+    {
+      "id": 13933,
+      "slot": "SHIELD",
+      "name": {
+        "en": "Enchant Shield - Frost Resistance",
+        "ru": "Чары для щита: сопротивление льду"
+      },
+      "short": {
+        "en": "Frost Resistance",
+        "ru": "Сопротивление льду"
+      },
+      "effect": {
+        "en": "+8 Frost Resistance",
+        "ru": "Сопротивление магии льда +8"
+      },
+      "desc": {
+        "en": "Permanently enchant a shield to give +8 Frost Resistance.",
+        "ru": "Наложение на обувь чар, повышающих сопротивление магии льда на 8 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 1
+        },
+        {
+          "item": 3829,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 103,
+        "en": 97
+      }
+    },
+    {
+      "id": 13935,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Agility",
+        "ru": "Чары для обуви: ловкость III"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость III"
+      },
+      "effect": {
+        "en": "+5 Agility",
+        "ru": "Ловкость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +5 Agility.",
+        "ru": "Наложение на обувь чар, повышающих ловкость на 5 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 66,
+        "en": 61
+      }
+    },
+    {
+      "id": 13937,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Greater Impact",
+        "ru": "Чары для двуручного оружия: импульс IV"
+      },
+      "short": {
+        "en": "Greater Impact",
+        "ru": "Импульс IV"
+      },
+      "effect": {
+        "en": "+7 Damage",
+        "ru": "Урон +7"
+      },
+      "desc": {
+        "en": "Permanently enchant a two-handed melee weapon to do +7 damage.",
+        "ru": "Наложение на двуручное оружие ближнего боя чар, увеличивающих наносимый урон на 7 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 1
+        },
+        {
+          "item": 11176,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 92,
+        "en": 87
+      }
+    },
+    {
+      "id": 13939,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Greater Strength",
+        "ru": "Чары для наручей: большая сила"
+      },
+      "short": {
+        "en": "Greater Strength",
+        "ru": "Большая сила"
+      },
+      "effect": {
+        "en": "+7 Strength",
+        "ru": "Сила +7"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +7 Strength.",
+        "ru": "Применяет к наручам чары, повышающие силу на 7."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11176,
+          "qty": 1
+        },
+        {
+          "item": 11174,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 45,
+        "en": 46
+      }
+    },
+    {
+      "id": 13941,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Stats",
+        "ru": "Чары для нагрудника: все характеристики III"
+      },
+      "short": {
+        "en": "Stats",
+        "ru": "Все характеристики III"
+      },
+      "effect": {
+        "en": "+3 All stats",
+        "ru": "Все характеристики +3"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to grant +3 to all stats.",
+        "ru": "Наложение на нагрудник чар, повышающих все характеристики на 3 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 1
+        },
+        {
+          "item": 11176,
+          "qty": 1
+        },
+        {
+          "item": 11175,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 14,
+        "en": 16
+      }
+    },
+    {
+      "id": 13943,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Greater Striking",
+        "ru": "Чары для оружия: удар IV"
+      },
+      "short": {
+        "en": "Greater Striking",
+        "ru": "Удар IV"
+      },
+      "effect": {
+        "en": "+4 Damage",
+        "ru": "Урон +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 4 additional points of damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 4 ед."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 1
+        },
+        {
+          "item": 11175,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 80,
+        "en": 74
+      }
+    },
+    {
+      "id": 13945,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Greater Stamina",
+        "ru": "Чары для браслетов: выносливость IV"
+      },
+      "short": {
+        "en": "Greater Stamina",
+        "ru": "Выносливость IV"
+      },
+      "effect": {
+        "en": "+7 Stamina",
+        "ru": "Выносливость +7"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +7 Stamina.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 7."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11176,
+          "qty": 3
+        }
+      ],
+      "order": {
+        "ru": 30,
+        "en": 40
+      }
+    },
+    {
+      "id": 13948,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Minor Haste",
+        "ru": "Чары для перчаток: малое ускорение"
+      },
+      "short": {
+        "en": "Minor Haste",
+        "ru": "Малое ускорение"
+      },
+      "effect": {
+        "en": "+1% Attack and casting speed",
+        "ru": "Скорость атак и применения заклинаний +1%"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant a +1% attack and casting speed bonus.",
+        "ru": "Применяет к перчаткам чары, повышающие скорость атак и применения заклинаний на 1%."
+      },
+      "icon": "spell_holy_greaterheal",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 1
+        },
+        {
+          "item": 8153,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 58,
+        "en": 50
+      }
+    },
+    {
+      "id": 20009,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Superior Spirit",
+        "ru": "Чары для браслетов: высший дух"
+      },
+      "short": {
+        "en": "Superior Spirit",
+        "ru": "Высший дух"
+      },
+      "effect": {
+        "en": "+9 Spirit",
+        "ru": "Дух +9"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +9 Spirit.",
+        "ru": "Применяет к наручам чары, повышающие дух на 9."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16202,
+          "qty": 2
+        },
+        {
+          "item": 11176,
+          "qty": 7
+        }
+      ],
+      "order": {
+        "ru": 35,
+        "en": 36
+      }
+    },
+    {
+      "id": 20010,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Superior Strength",
+        "ru": "Чары для браслетов: высшая сила"
+      },
+      "short": {
+        "en": "Superior Strength",
+        "ru": "Высшая сила"
+      },
+      "effect": {
+        "en": "+9 Strength",
+        "ru": "Сила +9"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +9 Strength.",
+        "ru": "Применяет к наручам чары, повышающие силу на 9."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16204,
+          "qty": 6
+        },
+        {
+          "item": 16203,
+          "qty": 6
+        }
+      ],
+      "order": {
+        "ru": 44,
+        "en": 45
+      }
+    },
+    {
+      "id": 20011,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Superior Stamina",
+        "ru": "Чары для браслетов: высшая выносливость"
+      },
+      "short": {
+        "en": "Superior Stamina",
+        "ru": "Высшая выносливость"
+      },
+      "effect": {
+        "en": "+9 Stamina",
+        "ru": "Выносливость +9"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to give +9 Stamina.",
+        "ru": "Применяет к наручам чары, повышающие выносливость на 9."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16204,
+          "qty": 15
+        }
+      ],
+      "order": {
+        "ru": 29,
+        "en": 39
+      }
+    },
+    {
+      "id": 20012,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Greater Agility",
+        "ru": "Чары для перчаток: ловкость III"
+      },
+      "short": {
+        "en": "Greater Agility",
+        "ru": "Ловкость III"
+      },
+      "effect": {
+        "en": "+10 Agility",
+        "ru": "Ловкость +10"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +10 Agility.",
+        "ru": "Применяет к перчаткам чары, повышающие ловкость на 10."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16202,
+          "qty": 2
+        },
+        {
+          "item": 16204,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 48,
+        "en": 48
+      }
+    },
+    {
+      "id": 20013,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Greater Strength",
+        "ru": "Чары для перчаток: сила III"
+      },
+      "short": {
+        "en": "Greater Strength",
+        "ru": "Сила III"
+      },
+      "effect": {
+        "en": "+10 Strength",
+        "ru": "Сила +10"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +10 Strength.",
+        "ru": "Применяет к перчаткам чары, повышающие силу на 10."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 4
+        },
+        {
+          "item": 16204,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 56,
+        "en": 58
+      }
+    },
+    {
+      "id": 20020,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Greater Stamina",
+        "ru": "Чары для обуви: выносливость IV"
+      },
+      "short": {
+        "en": "Greater Stamina",
+        "ru": "Выносливость IV"
+      },
+      "effect": {
+        "en": "+7 Stamina",
+        "ru": "Выносливость +7"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +7 Stamina.",
+        "ru": "Наложение на обувь чар, повышающих выносливость на 7 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11176,
+          "qty": 6
+        }
+      ],
+      "order": {
+        "ru": 60,
+        "en": 67
+      }
+    },
+    {
+      "id": 20023,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Greater Agility",
+        "ru": "Чары для обуви: ловкость IV"
+      },
+      "short": {
+        "en": "Greater Agility",
+        "ru": "Ловкость IV"
+      },
+      "effect": {
+        "en": "+7 Agility",
+        "ru": "Ловкость +7"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +7 Agility.",
+        "ru": "Наложение на обувь чар, повышающих ловкость на 7 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 8
+        }
+      ],
+      "order": {
+        "ru": 65,
+        "en": 60
+      }
+    },
+    {
+      "id": 20024,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Spirit",
+        "ru": "Чары для обуви: дух III"
+      },
+      "short": {
+        "en": "Spirit",
+        "ru": "Дух III"
+      },
+      "effect": {
+        "en": "+5 Spirit",
+        "ru": "Дух +5"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to give +5 Spirit.",
+        "ru": "Наложение на обувь чар, повышающих дух на 5 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 2
+        },
+        {
+          "item": 16202,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 64,
+        "en": 66
+      }
+    },
+    {
+      "id": 20026,
+      "slot": "CHEST",
+      "name": {
+        "en": "Enchant Chest - Major Stamina",
+        "ru": "Чары для нагрудника: великая выносливость"
+      },
+      "short": {
+        "en": "Major Stamina",
+        "ru": "Великая выносливость"
+      },
+      "effect": {
+        "en": "+10 Stamina",
+        "ru": "Выносливость +10"
+      },
+      "desc": {
+        "en": "Permanently enchant a piece of chest armor to grant +10 Stamina.",
+        "ru": "Применяет к нагруднику чары, повышающие выносливость на 10."
+      },
+      "icon": "inv_misc_note_01",
+      "reagents": [
+        {
+          "item": 16204,
+          "qty": 6
+        },
+        {
+          "item": 14343,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 17,
+        "en": 23
+      }
+    },
+    {
+      "id": 20030,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Superior Impact",
+        "ru": "Чары для двуручного оружия: высший импульс"
+      },
+      "short": {
+        "en": "Superior Impact",
+        "ru": "Высший импульс"
+      },
+      "effect": {
+        "en": "+9 Damage",
+        "ru": "Урон +9"
+      },
+      "desc": {
+        "en": "Permanently enchant a two-handed melee weapon to do +9 damage.",
+        "ru": "Наложение нРдвуручное оружие ближнего боя чар, увеличивающих наносимый урон на 9 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 4
+        },
+        {
+          "item": 16204,
+          "qty": 10
+        }
+      ],
+      "order": {
+        "ru": 91,
+        "en": 86
+      }
+    },
+    {
+      "id": 20031,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Superior Striking",
+        "ru": "Чары для оружия: высший удар"
+      },
+      "short": {
+        "en": "Superior Striking",
+        "ru": "Высший удар"
+      },
+      "effect": {
+        "en": "+5 Damage",
+        "ru": "Урон +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to do 5 additional points of damage.",
+        "ru": "Наложение на оружие ближнего боя чар, увеличивающих наносимый урон на 5 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 2
+        },
+        {
+          "item": 16203,
+          "qty": 10
+        }
+      ],
+      "order": {
+        "ru": 79,
+        "en": 73
+      }
+    },
+    {
+      "id": 20033,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Unholy Weapon",
+        "ru": "Чары для оружия - проклятое оружие"
+      },
+      "short": {
+        "en": "Unholy Weapon",
+        "ru": "Проклятое оружие"
+      },
+      "effect": {
+        "en": "Often inflict a curse on the target reducing their melee damage.",
+        "ru": "Способны с большой вероятностью накладывать на противника проклятье, снижающее наносимый им в ближнем бою урон."
+      },
+      "desc": {
+        "en": "Permanently enchant a melee weapon to often inflict a curse on the target reducing their melee damage.",
+        "ru": "Обучение наложению на оружие ближнего боя чар, способных с большой вероятностью накладывать на противника проклятье, снижающее наносимый им в ближнем бою урон."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 4
+        },
+        {
+          "item": 12808,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 76,
+        "en": 84
+      }
+    },
+    {
+      "id": 20034,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Crusader",
+        "ru": "Чары для оружия: рыцарь"
+      },
+      "short": {
+        "en": "Crusader",
+        "ru": "Рыцарь"
+      },
+      "effect": {
+        "en": "Often when attacking in melee it heals for 75 to 125 and increases Strength by 100 for 15 sec.",
+        "ru": "Периодически восполняют 75 в 125 ед. здоровья и повышают силу на 100 ед. на 15 сек после совершения атаки."
+      },
+      "desc": {
+        "en": "Permanently enchant a melee weapon so that often when attacking in melee it heals for 75 to 125 and increases Strength by 100 for 15 sec.",
+        "ru": "Наложение на оружие ближнего боя чар, периодически восполняющих 75 в 125 ед. здоровья и повышающих силу на 100 ед. на 15 сек после совершения атаки."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 4
+        },
+        {
+          "item": 12811,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 77,
+        "en": 72
+      }
+    },
+    {
+      "id": 20035,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Major Spirit",
+        "ru": "Чары для двуручного оружия: дух IV"
+      },
+      "short": {
+        "en": "Major Spirit",
+        "ru": "Дух IV"
+      },
+      "effect": {
+        "en": "+9 Spirit",
+        "ru": "Дух +9"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-Handed Melee Weapon to add 9 to Spirit.",
+        "ru": "Наложение на двуручное оружие ближнего боя чар, повышающих дух на 9 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 12
+        },
+        {
+          "item": 14344,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 85,
+        "en": 95
+      }
+    },
+    {
+      "id": 20036,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Major Intellect",
+        "ru": "Чары для двуручного оружия: интеллект IV"
+      },
+      "short": {
+        "en": "Major Intellect",
+        "ru": "Интеллект IV"
+      },
+      "effect": {
+        "en": "+9 Intellect",
+        "ru": "Интеллект +9"
+      },
+      "desc": {
+        "en": "Permanently enchant a Two-Handed Melee Weapon to add 9 to intellect.",
+        "ru": "Наложение на двуручное оружие ближнего боя чар, повышающих интеллект на 9 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 12
+        },
+        {
+          "item": 14344,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 86,
+        "en": 92
+      }
+    },
+    {
+      "id": 23800,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Agility",
+        "ru": "Чары для оружия: ловкость"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость"
+      },
+      "effect": {
+        "en": "+15 Agility",
+        "ru": "Ловкость +15"
+      },
+      "desc": {
+        "en": "Permanently enchant a melee weapon to grant +15 Agility.",
+        "ru": "Наложение на оружие ближнего боя чар, повышающих ловкость на 15 ед."
+      },
+      "icon": "inv_misc_note_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 6
+        },
+        {
+          "item": 16203,
+          "qty": 6
+        },
+        {
+          "item": 16204,
+          "qty": 4
+        },
+        {
+          "item": 7082,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 72,
+        "en": 71
+      }
+    },
+    {
+      "id": 23801,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Mana Regeneration",
+        "ru": "Чары для браслетов: восполнение маны"
+      },
+      "short": {
+        "en": "Mana Regeneration",
+        "ru": "Восполнение маны"
+      },
+      "effect": {
+        "en": "+4 Mana every 5 sec",
+        "ru": "Мана +4 раз в 5 сек"
+      },
+      "desc": {
+        "en": "Permanently enchant bracers to restore 4 mana every 5 seconds.",
+        "ru": "Наложение на наручи чар, восполняющих 4 ед. маны раз в 5 сек."
+      },
+      "icon": "inv_misc_note_01",
+      "reagents": [
+        {
+          "item": 16204,
+          "qty": 16
+        },
+        {
+          "item": 16203,
+          "qty": 4
+        },
+        {
+          "item": 7080,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 41,
+        "en": 34
+      }
+    },
+    {
+      "id": 27837,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Agility",
+        "ru": "Чары для двуручного оружия: ловкость"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость"
+      },
+      "effect": {
+        "en": "+25 Agility",
+        "ru": "Ловкость +25"
+      },
+      "desc": {
+        "en": "Permanently enchant a two-handed melee weapon to grant +25 Agility.",
+        "ru": "Наложение на двуручное оружие ближнего боя чар, повышающих ловкость на 25 ед."
+      },
+      "icon": "inv_misc_note_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 10
+        },
+        {
+          "item": 16203,
+          "qty": 6
+        },
+        {
+          "item": 16204,
+          "qty": 14
+        },
+        {
+          "item": 7082,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 88,
+        "en": 85
+      }
+    },
+    {
+      "id": 1213622,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Holy Power",
+        "ru": "Чары для перчаток: священная сила"
+      },
+      "short": {
+        "en": "Holy Power",
+        "ru": "Священная сила"
+      },
+      "effect": {
+        "en": "+20 Holy damage",
+        "ru": "Урон от светлой магии +20"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to increase holy damage by up to 20.",
+        "ru": "Применяет к перчаткам постоянные чары, увеличивающие урон от светлой магии максимум на 20 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 20725,
+          "qty": 2
+        },
+        {
+          "item": 14344,
+          "qty": 5
+        },
+        {
+          "item": 13180,
+          "qty": 5
+        },
+        {
+          "item": 12735,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 59,
+        "en": 52
+      }
+    },
+    {
+      "id": 1219579,
+      "slot": "OFFHAND",
+      "name": {
+        "en": "Enchant Off-Hand - Wisdom",
+        "ru": "Чары для предмета в левой руке - мудрость"
+      },
+      "short": {
+        "en": "Wisdom",
+        "ru": "Мудрость"
+      },
+      "effect": {
+        "en": "+6 Intellect, +5 Spirit",
+        "ru": "Интеллект +6, дух +5"
+      },
+      "desc": {
+        "en": "Permanently enchant an Off-Hand to add 6 to intellect and 5 to spirit.",
+        "ru": "Применяет к предмету в левой руке постоянные чары, повышающие интеллект на 6, а дух – на 5."
+      },
+      "icon": "inv_enchant_formulasuperior_01",
+      "reagents": [
+        {
+          "item": 14344,
+          "qty": 6
+        },
+        {
+          "item": 16204,
+          "qty": 18
+        },
+        {
+          "item": 7082,
+          "qty": 1
+        },
+        {
+          "item": 7080,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 104,
+        "en": 104
+      }
+    },
+    {
+      "id": 1219580,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Spellblasting",
+        "ru": "Чары для двуручного оружия - взрыв чар"
+      },
+      "short": {
+        "en": "Spellblasting",
+        "ru": "Взрыв чар"
+      },
+      "effect": {
+        "en": "+65 Spell Power",
+        "ru": "Сила заклинаний +65"
+      },
+      "desc": {
+        "en": "Permanently enchant a 2H Weapon to add 65 Spell Power.",
+        "ru": "Применяет к двуручному оружие постоянные чары, повышающие силу заклинаний на 65."
+      },
+      "icon": "inv_enchant_formulasuperior_01",
+      "reagents": [
+        {
+          "item": 20725,
+          "qty": 3
+        },
+        {
+          "item": 16204,
+          "qty": 24
+        },
+        {
+          "item": 12938,
+          "qty": 1
+        },
+        {
+          "item": 8831,
+          "qty": 6
+        }
+      ],
+      "order": {
+        "ru": 89,
+        "en": 94
+      }
+    },
+    {
+      "id": 1219587,
+      "slot": "CLOAK",
+      "name": {
+        "en": "Enchant Cloak - Agility",
+        "ru": "Чары для плаща - ловкость"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость"
+      },
+      "effect": {
+        "en": "+5 Agility",
+        "ru": "Ловкость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a Cloak to add 5 to agility.",
+        "ru": "Применяет к плащу постоянные чары, повышающие ловкость на 5."
+      },
+      "icon": "inv_enchant_formulasuperior_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 3
+        },
+        {
+          "item": 16204,
+          "qty": 9
+        },
+        {
+          "item": 7078,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 8,
+        "en": 4
+      }
+    },
+    {
+      "id": 1220624,
+      "slot": "BRACER",
+      "name": {
+        "en": "Enchant Bracer - Greater Spellpower",
+        "ru": "Чары для наручей - сила заклинаний II"
+      },
+      "short": {
+        "en": "Greater Spellpower",
+        "ru": "Сила заклинаний II"
+      },
+      "effect": {
+        "en": "+16 Spell power",
+        "ru": "Сила заклинаний +16"
+      },
+      "desc": {
+        "en": "Permanently enchant Bracers to add 16 to spell power.",
+        "ru": "Применяет к наручам постоянные чары, повышающие силу заклинаний на 16."
+      },
+      "icon": "inv_enchant_formulasuperior_01",
+      "reagents": [
+        {
+          "item": 16203,
+          "qty": 3
+        },
+        {
+          "item": 16204,
+          "qty": 9
+        },
+        {
+          "item": 12808,
+          "qty": 12
+        },
+        {
+          "item": 8831,
+          "qty": 2
+        }
+      ],
+      "order": {
+        "ru": 47,
+        "en": 35
+      }
+    },
+    {
+      "id": 1248528,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Advanced Skinning",
+        "ru": "Чары для перчаток: улучшенное снятие шкур"
+      },
+      "short": {
+        "en": "Advanced Skinning",
+        "ru": "Улучшенное снятие шкур"
+      },
+      "effect": {
+        "en": "+10 Skinning skill",
+        "ru": "Навык снятия шкур +10"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to grant +10 skinning skill.",
+        "ru": "Применяет к перчаткам чары, повышающие навык снятия шкур на 10."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11176,
+          "qty": 2
+        },
+        {
+          "item": 15407,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 53,
+        "en": 55
+      }
+    },
+    {
+      "id": 1248636,
+      "slot": "WEAPON2H",
+      "name": {
+        "en": "Enchant 2H Weapon - Mighty Healing Power",
+        "ru": "Enchant 2H Weapon - Mighty Healing Power"
+      },
+      "short": {
+        "en": "Mighty Healing Power",
+        "ru": "Mighty Healing Power"
+      },
+      "effect": {
+        "en": "+100 Healing, +34 Damage",
+        "ru": "Сила исцеления +100, урон +34"
+      },
+      "desc": {
+        "en": "Permanently enchant a two-handed melee weapon to increase healing by up to 100 and damage by up to 34.",
+        "ru": "Применяет к двуручному оружию ближнего боя постоянные чары, увеличивающие силу исцеления максимум на 100, а наносимый урон максимум на 34 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 248819,
+          "qty": 4
+        },
+        {
+          "item": 16203,
+          "qty": 6
+        },
+        {
+          "item": 249726,
+          "qty": 4
+        },
+        {
+          "item": 249274,
+          "qty": 4
+        },
+        {
+          "item": 20725,
+          "qty": 4
+        },
+        {
+          "item": 248820,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 90,
+        "en": 91
+      }
+    },
+    {
+      "id": 1248640,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Superior Strength",
+        "ru": "Чары для перчаток: высшая сила"
+      },
+      "short": {
+        "en": "Superior Strength",
+        "ru": "Высшая сила"
+      },
+      "effect": {
+        "en": "+15 Strength",
+        "ru": "Сила +15"
+      },
+      "desc": {
+        "en": "Permanently enchant gloves to increase Strength by 15.",
+        "ru": "Применяет к перчаткам постоянные чары, повышающие силу на 15."
+      },
+      "icon": "inv_enchant_formulasuperior_01",
+      "reagents": [
+        {
+          "item": 20725,
+          "qty": 4
+        },
+        {
+          "item": 16203,
+          "qty": 8
+        },
+        {
+          "item": 7076,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 55,
+        "en": 57
+      }
+    },
+    {
+      "id": 1248757,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Insight",
+        "ru": "Чары для оружия: озарение"
+      },
+      "short": {
+        "en": "Insight",
+        "ru": "Озарение"
+      },
+      "effect": {
+        "en": "Have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
+        "ru": "С некоторой вероятностью дают эффект «Озарение» при применении заклинания. «Озарение» повышает дух на 100% на 10 сек."
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to have a chance to grant Insight when you cast a spell, increasing Spirit by 100% for 10 sec.",
+        "ru": "Применяет к оружию ближнего боя чары, с некоторой вероятностью дающие эффект \"Озарение\" при применении заклинания. \"Озарение\" повышает дух на 100% на 10 сек."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 10940,
+          "qty": 10
+        },
+        {
+          "item": 11084,
+          "qty": 4
+        },
+        {
+          "item": 11082,
+          "qty": 4
+        },
+        {
+          "item": 249391,
+          "qty": 4
+        },
+        {
+          "item": 249399,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 74,
+        "en": 81
+      }
+    },
+    {
+      "id": 1248760,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Recovery",
+        "ru": "Чары для оружия: восстановление"
+      },
+      "short": {
+        "en": "Recovery",
+        "ru": "Восстановление"
+      },
+      "effect": {
+        "en": "Trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
+        "ru": "При парировании вашей атаки или уклонения от нее дают вам эффект «Восстановление», восполняющий 5% максимального запаса здоровья. Эффект срабатывает не чаще чем раз в 10 сек."
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to trigger Recovery when you are Parried or Dodged, healing you for 5% of your maximum health. Cannot occur more often than once every 10 sec.",
+        "ru": "Применяет к оружию ближнего боя постоянные чары, которые при парировании вашей атаки или уклонения от нее дают вам эффект \"Восстановление\", восполняющий 5% максимального запаса здоровья. Эффект срабатывает не чаще чем раз в 10 сек."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 6
+        },
+        {
+          "item": 11084,
+          "qty": 4
+        },
+        {
+          "item": 11082,
+          "qty": 6
+        },
+        {
+          "item": 249391,
+          "qty": 4
+        },
+        {
+          "item": 2775,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 71,
+        "en": 82
+      }
+    },
+    {
+      "id": 1248805,
+      "slot": "WEAPON",
+      "name": {
+        "en": "Enchant Weapon - Revelation",
+        "ru": "Чары для оружия: откровение"
+      },
+      "short": {
+        "en": "Revelation",
+        "ru": "Откровение"
+      },
+      "effect": {
+        "en": "Have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
+        "ru": "При некритическом попадании ваших заклинаний прямого действия с некоторой вероятностью дают эффект «Откровение», повышающий вероятность критического удара следующего заклинания прямого действия на 100%. Чем выше ваша вероятность критического удара, тем ниже вероятность срабатывания «Откровения»."
+      },
+      "desc": {
+        "en": "Permanently enchant a Melee Weapon to have a chance to trigger Revelation when a non-periodic spell fails to critically strike. Revelation grants 100% increased critical strike chance to the next non-periodic spell cast. Revelation's chance to trigger is diminished as your critical strike chance increases.",
+        "ru": "Применяет к оружию ближнего боя чары, которые при некритическом попадании ваших заклинаний прямого действия с некоторой вероятностью дают эффект \"Откровение\", повышающий вероятность критического удара следующего заклинания прямого действия на 100%. Чем выше ваша вероятность критического удара, тем ниже вероятность срабатывания \"Откровения\"."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11083,
+          "qty": 8
+        },
+        {
+          "item": 11084,
+          "qty": 6
+        },
+        {
+          "item": 11082,
+          "qty": 2
+        },
+        {
+          "item": 249409,
+          "qty": 4
+        },
+        {
+          "item": 249410,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 75,
+        "en": 83
+      }
+    },
+    {
+      "id": 1249019,
+      "slot": "NECK",
+      "name": {
+        "en": "Enchant Necklace - Strength",
+        "ru": "Чары для ожерелья: сила"
+      },
+      "short": {
+        "en": "Strength",
+        "ru": "Сила"
+      },
+      "effect": {
+        "en": "+5 Strength",
+        "ru": "Сила +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a necklace to increase Strength by 5.",
+        "ru": "Применяет к ожерелью постоянные чары, повышающие силу на 5."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 4
+        },
+        {
+          "item": 11178,
+          "qty": 4
+        },
+        {
+          "item": 11176,
+          "qty": 10
+        },
+        {
+          "item": 249410,
+          "qty": 4
+        },
+        {
+          "item": 249425,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 1,
+        "en": 3
+      }
+    },
+    {
+      "id": 1249057,
+      "slot": "NECK",
+      "name": {
+        "en": "Enchant Necklace - Spell Power",
+        "ru": "Чары для ожерелья: сила заклинаний"
+      },
+      "short": {
+        "en": "Spell Power",
+        "ru": "Сила заклинаний"
+      },
+      "effect": {
+        "en": "+6 Spell damage and healing",
+        "ru": "Урон от заклинаний и сила исцеления +6"
+      },
+      "desc": {
+        "en": "Permanently enchant a necklace to increase spell damage and healing by up to 6.",
+        "ru": "Применяет к ожерелью постоянные чары, увеличивающие урон от заклинаний и силу исцеления максимум на 6 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 5
+        },
+        {
+          "item": 11178,
+          "qty": 3
+        },
+        {
+          "item": 11176,
+          "qty": 8
+        },
+        {
+          "item": 249409,
+          "qty": 4
+        },
+        {
+          "item": 249430,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 3,
+        "en": 2
+      }
+    },
+    {
+      "id": 1249058,
+      "slot": "NECK",
+      "name": {
+        "en": "Enchant Necklace - Healing Power",
+        "ru": "Чары для ожерелья: целительная сила"
+      },
+      "short": {
+        "en": "Healing Power",
+        "ru": "Целительная сила"
+      },
+      "effect": {
+        "en": "+11 Healing, +4 Spell damage",
+        "ru": "Сила исцеления +11, урон от заклинаний +4"
+      },
+      "desc": {
+        "en": "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4.",
+        "ru": "Применяет к ожерелью постоянные чары, увеличивающие силу исцеления максимум на 11, а урон от заклинаний – максимум на 4 ед."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 3
+        },
+        {
+          "item": 11178,
+          "qty": 5
+        },
+        {
+          "item": 11176,
+          "qty": 4
+        },
+        {
+          "item": 249391,
+          "qty": 4
+        },
+        {
+          "item": 249424,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 2,
+        "en": 1
+      }
+    },
+    {
+      "id": 1249059,
+      "slot": "NECK",
+      "name": {
+        "en": "Enchant Necklace - Agility",
+        "ru": "Чары для ожерелья: ловкость"
+      },
+      "short": {
+        "en": "Agility",
+        "ru": "Ловкость"
+      },
+      "effect": {
+        "en": "+5 Agility",
+        "ru": "Ловкость +5"
+      },
+      "desc": {
+        "en": "Permanently enchant a necklace to increase Agility by 5.",
+        "ru": "Применяет к ожерелью постоянные чары, повышающие ловкость на 5."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11175,
+          "qty": 2
+        },
+        {
+          "item": 11178,
+          "qty": 8
+        },
+        {
+          "item": 11176,
+          "qty": 6
+        },
+        {
+          "item": 249410,
+          "qty": 4
+        },
+        {
+          "item": 249430,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 0,
+        "en": 0
+      }
+    },
+    {
+      "id": 1294054,
+      "slot": "GLOVES",
+      "name": {
+        "en": "Enchant Gloves - Lotus Claw",
+        "ru": "Чары для перчаток: лотосовый коготь"
+      },
+      "short": {
+        "en": "Lotus Claw",
+        "ru": "Лотосовый коготь"
+      },
+      "effect": {
+        "en": "Give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+        "ru": "Позволяют с низкой вероятностью получить лотос смерти при сборе любого вида трав на Хиджале."
+      },
+      "desc": {
+        "en": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.",
+        "ru": "Применяет к перчаткам постоянные чары, позволяющие с низкой вероятностью получить лотос смерти при сборе любого вида трав на Хиджале."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 248822,
+          "qty": 1
+        },
+        {
+          "item": 14343,
+          "qty": 2
+        },
+        {
+          "item": 16204,
+          "qty": 12
+        },
+        {
+          "item": 16202,
+          "qty": 4
+        }
+      ],
+      "order": {
+        "ru": 50,
+        "en": 53
+      }
+    },
+    {
+      "id": 1328948,
+      "slot": "BOOTS",
+      "name": {
+        "en": "Enchant Boots - Speed",
+        "ru": "Чары для обуви: скорость передвижения"
+      },
+      "short": {
+        "en": "Speed",
+        "ru": "Скорость передвижения"
+      },
+      "effect": {
+        "en": "+8% Movement speed",
+        "ru": "Скорость передвижения +8%"
+      },
+      "desc": {
+        "en": "Permanently enchant boots to increase movement speed by 8%.",
+        "ru": "Применяет к обуви постоянные чары, повышающие скорость передвижения на 8%."
+      },
+      "icon": "inv_enchant_formulagood_01",
+      "reagents": [
+        {
+          "item": 11178,
+          "qty": 2
+        },
+        {
+          "item": 11176,
+          "qty": 8
+        },
+        {
+          "item": 11175,
+          "qty": 2
+        },
+        {
+          "item": 12361,
+          "qty": 1
+        }
+      ],
+      "order": {
+        "ru": 69,
+        "en": 64
+      }
+    }
+  ],
+  "items": {
+    "2775": {
+      "name": {
+        "en": "Silver Ore",
+        "ru": "Серебряная руда"
+      },
+      "icon": "inv_stone_16",
+      "quality": 2
+    },
+    "3829": {
+      "name": {
+        "en": "Frost Oil",
+        "ru": "Масло льда"
+      },
+      "icon": "inv_potion_20",
+      "quality": 1
+    },
+    "6037": {
+      "name": {
+        "en": "Truesilver Bar",
+        "ru": "Слиток истинного серебра"
+      },
+      "icon": "inv_ingot_08",
+      "quality": 2
+    },
+    "6370": {
+      "name": {
+        "en": "Blackmouth Oil",
+        "ru": "Масло черноротика"
+      },
+      "icon": "inv_drink_12",
+      "quality": 1
+    },
+    "6371": {
+      "name": {
+        "en": "Fire Oil",
+        "ru": "Зажигательное масло"
+      },
+      "icon": "inv_potion_38",
+      "quality": 1
+    },
+    "7067": {
+      "name": {
+        "en": "Elemental Earth",
+        "ru": "Первородная земля"
+      },
+      "icon": "inv_ore_iron_01",
+      "quality": 1
+    },
+    "7068": {
+      "name": {
+        "en": "Elemental Fire",
+        "ru": "Первородный огонь"
+      },
+      "icon": "spell_fire_fire",
+      "quality": 1
+    },
+    "7076": {
+      "name": {
+        "en": "Essence of Earth",
+        "ru": "Субстанция Земли"
+      },
+      "icon": "spell_nature_strengthofearthtotem02",
+      "quality": 2
+    },
+    "7078": {
+      "name": {
+        "en": "Essence of Fire",
+        "ru": "Субстанция Огня"
+      },
+      "icon": "spell_fire_volcano",
+      "quality": 2
+    },
+    "7080": {
+      "name": {
+        "en": "Essence of Water",
+        "ru": "Субстанция Воды"
+      },
+      "icon": "spell_nature_acid_01",
+      "quality": 2
+    },
+    "7082": {
+      "name": {
+        "en": "Essence of Air",
+        "ru": "Субстанция Воздуха"
+      },
+      "icon": "spell_nature_earthbind",
+      "quality": 2
+    },
+    "7392": {
+      "name": {
+        "en": "Green Whelp Scale",
+        "ru": "Чешуя зеленого дракончика"
+      },
+      "icon": "inv_misc_monsterscales_12",
+      "quality": 1
+    },
+    "7909": {
+      "name": {
+        "en": "Aquamarine",
+        "ru": "Аквамарин"
+      },
+      "icon": "inv_misc_gem_crystal_02",
+      "quality": 2
+    },
+    "8153": {
+      "name": {
+        "en": "Wildvine",
+        "ru": "Дикая лоза"
+      },
+      "icon": "inv_misc_herb_03",
+      "quality": 1
+    },
+    "8831": {
+      "name": {
+        "en": "Purple Lotus",
+        "ru": "Лиловый лотос"
+      },
+      "icon": "inv_misc_herb_17",
+      "quality": 1
+    },
+    "9224": {
+      "name": {
+        "en": "Potion of Demon Slaying",
+        "ru": "Зелье истребления демонов"
+      },
+      "icon": "inv_potion_27",
+      "quality": 1
+    },
+    "10938": {
+      "name": {
+        "en": "Lesser Magic Essence",
+        "ru": "Малая магическая субстанция"
+      },
+      "icon": "inv_enchant_essencemagicsmall",
+      "quality": 2
+    },
+    "10940": {
+      "name": {
+        "en": "Strange Dust",
+        "ru": "Странная пыль"
+      },
+      "icon": "inv_enchant_duststrange",
+      "quality": 1
+    },
+    "10978": {
+      "name": {
+        "en": "Small Glimmering Shard",
+        "ru": "Малый мерцающий осколок"
+      },
+      "icon": "inv_enchant_shardglimmeringsmall",
+      "quality": 3
+    },
+    "10998": {
+      "name": {
+        "en": "Lesser Astral Essence",
+        "ru": "Малая астральная субстанция"
+      },
+      "icon": "inv_enchant_essenceastralsmall",
+      "quality": 2
+    },
+    "11082": {
+      "name": {
+        "en": "Greater Astral Essence",
+        "ru": "Великая астральная субстанция"
+      },
+      "icon": "inv_enchant_essenceastrallarge",
+      "quality": 2
+    },
+    "11083": {
+      "name": {
+        "en": "Soul Dust",
+        "ru": "Пыль духа"
+      },
+      "icon": "inv_enchant_dustsoul",
+      "quality": 1
+    },
+    "11084": {
+      "name": {
+        "en": "Large Glimmering Shard",
+        "ru": "Большой мерцающий осколок"
+      },
+      "icon": "inv_enchant_shardglimmeringlarge",
+      "quality": 3
+    },
+    "11134": {
+      "name": {
+        "en": "Lesser Mystic Essence",
+        "ru": "Малая таинственная субстанция"
+      },
+      "icon": "inv_enchant_essencemysticalsmall",
+      "quality": 2
+    },
+    "11135": {
+      "name": {
+        "en": "Greater Mystic Essence",
+        "ru": "Великая таинственная субстанция"
+      },
+      "icon": "inv_enchant_essencemysticallarge",
+      "quality": 2
+    },
+    "11137": {
+      "name": {
+        "en": "Vision Dust",
+        "ru": "Пыль провидения"
+      },
+      "icon": "inv_enchant_dustvision",
+      "quality": 1
+    },
+    "11138": {
+      "name": {
+        "en": "Small Glowing Shard",
+        "ru": "Малый светящийся осколок"
+      },
+      "icon": "inv_enchant_shardglowingsmall",
+      "quality": 3
+    },
+    "11139": {
+      "name": {
+        "en": "Large Glowing Shard",
+        "ru": "Большой светящийся осколок"
+      },
+      "icon": "inv_enchant_shardglowinglarge",
+      "quality": 3
+    },
+    "11174": {
+      "name": {
+        "en": "Lesser Nether Essence",
+        "ru": "Малая субстанция Пустоты"
+      },
+      "icon": "inv_enchant_essencenethersmall",
+      "quality": 2
+    },
+    "11175": {
+      "name": {
+        "en": "Greater Nether Essence",
+        "ru": "Великая субстанция Пустоты"
+      },
+      "icon": "inv_enchant_essencenetherlarge",
+      "quality": 2
+    },
+    "11176": {
+      "name": {
+        "en": "Dream Dust",
+        "ru": "Сонная пыль"
+      },
+      "icon": "inv_enchant_dustdream",
+      "quality": 1
+    },
+    "11177": {
+      "name": {
+        "en": "Small Radiant Shard",
+        "ru": "Малый светозарный осколок"
+      },
+      "icon": "inv_enchant_shardradientsmall",
+      "quality": 3
+    },
+    "11178": {
+      "name": {
+        "en": "Large Radiant Shard",
+        "ru": "Большой светозарный осколок"
+      },
+      "icon": "inv_enchant_shardradientlarge",
+      "quality": 3
+    },
+    "12361": {
+      "name": {
+        "en": "Blue Sapphire",
+        "ru": "Синий сапфир"
+      },
+      "icon": "inv_misc_gem_sapphire_02",
+      "quality": 2
+    },
+    "12735": {
+      "name": {
+        "en": "Frayed Abomination Stitching",
+        "ru": "Истлевшая шовная нить поганища"
+      },
+      "icon": "inv_misc_pelt_boar_ruin_03",
+      "quality": 2
+    },
+    "12808": {
+      "name": {
+        "en": "Essence of Undeath",
+        "ru": "Субстанция Нежити"
+      },
+      "icon": "spell_shadow_shadetruesight",
+      "quality": 2
+    },
+    "12811": {
+      "name": {
+        "en": "Righteous Orb",
+        "ru": "Сфера Праведности"
+      },
+      "icon": "inv_misc_gem_pearl_03",
+      "quality": 2
+    },
+    "12938": {
+      "name": {
+        "en": "Blood of Heroes",
+        "ru": "Кровь героев"
+      },
+      "icon": "inv_potion_33",
+      "quality": 1
+    },
+    "13180": {
+      "name": {
+        "en": "Stratholme Holy Water",
+        "ru": "Святая вода Стратхольма"
+      },
+      "icon": "inv_potion_75",
+      "quality": 1
+    },
+    "14343": {
+      "name": {
+        "en": "Small Brilliant Shard",
+        "ru": "Малый сверкающий осколок"
+      },
+      "icon": "inv_enchant_shardbrilliantsmall",
+      "quality": 3
+    },
+    "14344": {
+      "name": {
+        "en": "Large Brilliant Shard",
+        "ru": "Большой сверкающий осколок"
+      },
+      "icon": "inv_enchant_shardbrilliantlarge",
+      "quality": 3
+    },
+    "15407": {
+      "name": {
+        "en": "Cured Rugged Hide",
+        "ru": "Обработанная грубая шкура"
+      },
+      "icon": "inv_misc_pelt_bear_03",
+      "quality": 1
+    },
+    "16202": {
+      "name": {
+        "en": "Lesser Eternal Essence",
+        "ru": "Малая вечная субстанция"
+      },
+      "icon": "inv_enchant_essenceeternalsmall",
+      "quality": 2
+    },
+    "16203": {
+      "name": {
+        "en": "Greater Eternal Essence",
+        "ru": "Великая Вечная субстанция"
+      },
+      "icon": "inv_enchant_essenceeternallarge",
+      "quality": 2
+    },
+    "16204": {
+      "name": {
+        "en": "Illusion Dust",
+        "ru": "Пыль иллюзий"
+      },
+      "icon": "inv_enchant_dustillusion",
+      "quality": 1
+    },
+    "20725": {
+      "name": {
+        "en": "Nexus Crystal",
+        "ru": "Кристалл-источник"
+      },
+      "icon": "inv_enchant_shardnexuslarge",
+      "quality": 4
+    },
+    "247786": {
+      "name": {
+        "en": "Mote of Magic",
+        "ru": "Частица магии"
+      },
+      "icon": "inv_elemental_mote_mana",
+      "quality": 1
+    },
+    "248819": {
+      "name": {
+        "en": "Fel Crystal",
+        "ru": "Кристалл Скверны"
+      },
+      "icon": "inv_misc_uncutgemnormal1",
+      "quality": 2
+    },
+    "248820": {
+      "name": {
+        "en": "Torbernite",
+        "ru": "Торбернит"
+      },
+      "icon": "inv_jewelcrafting_gem_34",
+      "quality": 2
+    },
+    "248822": {
+      "name": {
+        "en": "Death Lotus",
+        "ru": "Лотос смерти"
+      },
+      "icon": "inv_nulllotus_void",
+      "quality": 2
+    },
+    "249274": {
+      "name": {
+        "en": "Stranglevine",
+        "ru": "Змеелоза"
+      },
+      "icon": "inv_herbalism_70_nightmaredreamleaf",
+      "quality": 2
+    },
+    "249391": {
+      "name": {
+        "en": "Pyrite",
+        "ru": "Колчедан"
+      },
+      "icon": "inv_ore_pyrite_nugget",
+      "quality": 2
+    },
+    "249399": {
+      "name": {
+        "en": "Frilled Lichen",
+        "ru": "Кудрявый лишайник"
+      },
+      "icon": "inv_misc_food_109_honeylichen",
+      "quality": 2
+    },
+    "249409": {
+      "name": {
+        "en": "Cerulean Dye",
+        "ru": "Небесно-голубая краска"
+      },
+      "icon": "inv_inscription_inkcerulean01",
+      "quality": 2
+    },
+    "249410": {
+      "name": {
+        "en": "Sulfuric Acid",
+        "ru": "Серная кислота"
+      },
+      "icon": "trade_alchemy",
+      "quality": 2
+    },
+    "249424": {
+      "name": {
+        "en": "Rosecap",
+        "ru": "Розовая шляпка"
+      },
+      "icon": "inv_misc_herb_talandrasrose",
+      "quality": 2
+    },
+    "249425": {
+      "name": {
+        "en": "Bauxite",
+        "ru": "Боксит"
+      },
+      "icon": "inv_ore_manticytenugget",
+      "quality": 2
+    },
+    "249430": {
+      "name": {
+        "en": "Magenta Dye",
+        "ru": "Малиновая краска"
+      },
+      "icon": "inv_inscription_inkpurple02",
+      "quality": 2
+    },
+    "249726": {
+      "name": {
+        "en": "Azerothium Bar",
+        "ru": "Слиток азеротия"
+      },
+      "icon": "inv_ingot_livingsteel",
+      "quality": 2
+    }
+  }
+}
