@@ -1302,6 +1302,20 @@
         "desc": "Применяет к наручам постоянные чары, повышающие силу заклинаний на 16."
       }
     },
+    "1248500": {
+      "en": {
+        "name": "Enchant Bracer - Greater Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +7 Agility."
+      },
+      "ru": {
+        "name": "Чары для наручей: большая ловкость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие ловкость на 7."
+      }
+    },
     "1248528": {
       "en": {
         "name": "Enchant Gloves - Advanced Skinning",
@@ -1342,6 +1356,20 @@
         "icon": "inv_enchant_formulasuperior_01",
         "quality": null,
         "desc": "Применяет к перчаткам постоянные чары, повышающие силу на 15."
+      }
+    },
+    "1248665": {
+      "en": {
+        "name": "Enchant Bracer - Superior Deflection",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 defense skill."
+      },
+      "ru": {
+        "name": "Чары для наручей: высшее отражение",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам постоянные чары, повышающие навык защиты на 9."
       }
     },
     "1248757": {
