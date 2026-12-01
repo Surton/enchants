@@ -1,5 +1,6 @@
 import { ExternalLinkIcon, SparklesIcon } from "lucide-react"
 
+import { CopyButton } from "@/components/copy-button"
 import { GameIcon } from "@/components/game-icon"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -73,30 +74,57 @@ export function EnchantCard({
       {enchant.reagents.length === 0 ? (
         <p className="text-sm text-muted-foreground">{t.noReagents}</p>
       ) : (
-        <ul className="-mx-2 flex flex-col">
+        <ul className="flex flex-col gap-1">
           {enchant.reagents.map(({ item, qty }) => {
             const info = ITEMS[item]
+            const name = info?.name[lang] ?? `#${item}`
+            const url = wowheadUrl("item", item, lang)
+            // The name is plain text to select and copy (for the auction house search); the icon
+            // and the arrow lead to Wowhead and show its tooltip.
             return (
-              <li key={item}>
+              <li key={item} className="flex items-center gap-3">
                 <a
-                  href={wowheadUrl("item", item, lang)}
+                  href={url}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center gap-3 rounded-lg px-2 py-1.5 transition-colors outline-none hover:bg-muted/70 focus-visible:ring-3 focus-visible:ring-ring/50"
+                  tabIndex={-1}
+                  aria-hidden="true"
+                  className="shrink-0"
                 >
                   <GameIcon icon={info?.icon ?? null} size={32} />
-                  <span
-                    className={cn(
-                      "min-w-0 flex-1 truncate text-sm font-medium",
-                      QUALITY_TEXT[info?.quality ?? 1]
-                    )}
-                  >
-                    {info?.name[lang] ?? `#${item}`}
-                  </span>
-                  <span className="text-sm font-medium tabular-nums">
-                    ×{qty}
-                  </span>
                 </a>
+                <span
+                  data-vaul-no-drag
+                  className={cn(
+                    "min-w-0 flex-1 text-sm font-medium break-words select-all",
+                    QUALITY_TEXT[info?.quality ?? 1]
+                  )}
+                >
+                  {name}
+                </span>
+                <span className="text-sm font-medium tabular-nums">×{qty}</span>
+                <span className="-mr-1.5 flex shrink-0 items-center">
+                  <CopyButton
+                    text={name}
+                    label={t.copyName(name)}
+                    done={t.copied}
+                  />
+                  <Button
+                    asChild
+                    variant="ghost"
+                    size="icon-sm"
+                    className="text-muted-foreground"
+                  >
+                    <a
+                      href={url}
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label={t.itemOnWowhead(name)}
+                    >
+                      <ExternalLinkIcon />
+                    </a>
+                  </Button>
+                </span>
               </li>
             )
           })}
