@@ -1092,6 +1092,20 @@
         "desc": "Наложение на обувь чар, повышающих дух на 5 ед."
       }
     },
+    "20025": {
+      "en": {
+        "name": "Enchant Chest - Greater Stats",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a piece of chest armor to grant +4 to all stats."
+      },
+      "ru": {
+        "name": "Чары для нагрудника: все характеристики IV",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Наложение на нагрудник чар, повышающих все характеристики на 4 ед."
+      }
+    },
     "20026": {
       "en": {
         "name": "Enchant Chest - Major Stamina",
@@ -1314,6 +1328,20 @@
         "icon": "inv_enchant_formulagood_01",
         "quality": null,
         "desc": "Применяет к наручам чары, повышающие ловкость на 7."
+      }
+    },
+    "1248510": {
+      "en": {
+        "name": "Enchant 2H Weapon - Lesser Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a Two-handed Melee Weapon to grant +15 Agility."
+      },
+      "ru": {
+        "name": "Enchant 2H Weapon - Lesser Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя постоянные чары, повышающие ловкость на 15."
       }
     },
     "1248528": {
