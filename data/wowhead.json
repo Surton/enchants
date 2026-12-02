@@ -1358,6 +1358,20 @@
         "desc": "Применяет к перчаткам чары, повышающие навык снятия шкур на 10."
       }
     },
+    "1248607": {
+      "ru": {
+        "name": "Enchant 2H Weapon - Mighty Spell Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к двуручному оружию ближнего боя постоянные чары, увеличивающие урон от заклинаний и силу исцеления максимум на 55 ед."
+      },
+      "en": {
+        "name": "Enchant 2H Weapon - Mighty Spell Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a two-handed melee weapon to increase damage and healing by up to 55."
+      }
+    },
     "1248636": {
       "en": {
         "name": "Enchant 2H Weapon - Mighty Healing Power",
@@ -1384,6 +1398,34 @@
         "icon": "inv_enchant_formulasuperior_01",
         "quality": null,
         "desc": "Применяет к перчаткам постоянные чары, повышающие силу на 15."
+      }
+    },
+    "1248645": {
+      "en": {
+        "name": "Enchant Gloves - Natural Power",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant gloves to increase Nature damage by up to 20."
+      },
+      "ru": {
+        "name": "Чары для перчаток: сила природы",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к перчаткам постоянные чары, увеличивающие урон от сил природы максимум на 20 ед."
+      }
+    },
+    "1248661": {
+      "ru": {
+        "name": "Чары для наручей: высшая интеллект",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие интеллект на 9."
+      },
+      "en": {
+        "name": "Enchant Bracer - Superior Intellect",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 Intellect."
       }
     },
     "1248665": {
@@ -1496,6 +1538,20 @@
         "icon": "inv_enchant_formulagood_01",
         "quality": null,
         "desc": "Применяет к ожерелью постоянные чары, повышающие ловкость на 5."
+      }
+    },
+    "1249060": {
+      "en": {
+        "name": "Enchant Necklace - Deflection",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant a necklace to increase defense skill by 5."
+      },
+      "ru": {
+        "name": "Чары для ожерелья: отражение",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к ожерелью постоянные чары, повышающие навык защиты на 5."
       }
     },
     "1294054": {
