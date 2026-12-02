@@ -1050,6 +1050,20 @@
         "desc": "Применяет к перчаткам чары, повышающие силу на 10."
       }
     },
+    "20017": {
+      "ru": {
+        "name": "Чары для щита: выносливость III",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Применяет к щиту чары, повышающие выносливость на 9."
+      },
+      "en": {
+        "name": "Enchant Shield - Greater Stamina",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant a shield to give +9 Stamina."
+      }
+    },
     "20020": {
       "en": {
         "name": "Enchant Boots - Greater Stamina",
