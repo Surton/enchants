@@ -842,7 +842,7 @@
           "qty": 1
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 11,
         "en": 7
@@ -1918,7 +1918,7 @@
           "qty": 1
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 147,
         "en": 139
@@ -3038,7 +3038,7 @@
           "qty": 2
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 51,
         "en": 52
@@ -3298,7 +3298,7 @@
           "qty": 8
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 5,
         "en": 11
@@ -3334,7 +3334,7 @@
           "qty": 4
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 143,
         "en": 141
@@ -3578,7 +3578,7 @@
           "qty": 1
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 30,
         "en": 27
