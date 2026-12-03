@@ -5414,7 +5414,7 @@
           "qty": 2
         }
       ],
-      "learned": false,
+      "learned": true,
       "order": {
         "ru": 36,
         "en": 20
