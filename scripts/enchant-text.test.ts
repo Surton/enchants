@@ -1,6 +1,21 @@
 import { describe, expect, it } from "vitest"
 
-import { effectOf, placementOf, shortName } from "./enchant-text.ts"
+import { effectOf, placementOf, shortName, slotOfName } from "./enchant-text.ts"
+
+describe("slotOfName", () => {
+  it("tells the slot by the English name, a two-handed weapon apart", () => {
+    expect(slotOfName("Enchant 2H Weapon - Lesser Spirit")).toBe("WEAPON2H")
+    expect(slotOfName("Enchant Weapon - Crusader")).toBe("WEAPON")
+    expect(slotOfName("Enchant Bracer - Minor Health")).toBe("BRACER")
+    expect(slotOfName("Enchant Necklace - Minor Stamina")).toBe("NECK")
+    expect(slotOfName("Enchant Off-Hand - Wisdom")).toBe("OFFHAND")
+  })
+
+  it("puts a name of no slot under OTHER", () => {
+    expect(slotOfName("Runed Arcanite Rod")).toBe("OTHER")
+    expect(slotOfName("Чары для оружия: рыцарь")).toBe("OTHER")
+  })
+})
 
 describe("shortName", () => {
   it("drops the slot part of English and Russian names", () => {
@@ -11,6 +26,12 @@ describe("shortName", () => {
     expect(shortName("Чары для перчаток: ловкость III")).toBe("Ловкость III")
     expect(shortName("Чары для предмета в левой руке - мудрость")).toBe(
       "Мудрость"
+    )
+  })
+
+  it("drops the recipe's prefix Wowhead gives one Russian name", () => {
+    expect(shortName("Формула: зачаровывание щита: малый блок")).toBe(
+      "Малый блок"
     )
   })
 
@@ -90,6 +111,16 @@ describe("effectOf, English", () => {
         "Permanently enchant a necklace to increase healing by up to 11 and spell damage by up to 4."
       ).text
     ).toBe("+11 Healing, +4 Spell damage")
+    expect(
+      en(
+        "Permanently enchant bracers so they increase the wearer's healing spells by up to 8 and damage spells by up to 3."
+      ).text
+    ).toBe("+8 Healing, +3 Damage")
+    expect(
+      en(
+        "Permanently enchant bracers to increase the effects of your healing spells by up to 24 and the effects of your damage spells by up to 8."
+      ).text
+    ).toBe("+24 Healing, +8 Damage")
     expect(
       en(
         "Permanently enchant a Melee Weapon to do 6 additional damage against Elementals."

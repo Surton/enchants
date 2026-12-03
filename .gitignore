@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Wowhead pages saved by hand for the import (npm run import reads them)
+/wowhead-pages/

@@ -44,6 +44,8 @@ export interface Enchant {
   /** Place in the list per language: slot by slot, one stat together, the strongest first. */
   order: Record<Lang, number>
   reagents: Reagent[]
+  /** The enchanter knows it. false: Forever characters already have it, the enchanter not yet. */
+  learned: boolean
 }
 
 export interface Item {

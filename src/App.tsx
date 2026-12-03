@@ -1,7 +1,11 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react"
 
 import { CardPlaceholder, EnchantCard } from "@/components/enchant-card"
-import { EnchantList, enchantRowId } from "@/components/enchant-list"
+import {
+  EnchantList,
+  enchantRowId,
+  type Elsewhere,
+} from "@/components/enchant-list"
 import { SearchBar, type SlotFilter } from "@/components/search-bar"
 import { SiteHeader } from "@/components/site-header"
 import {
@@ -12,21 +16,49 @@ import {
 } from "@/components/ui/drawer"
 import { useHashSelection } from "@/hooks/use-hash-selection"
 import { useMediaQuery } from "@/hooks/use-media-query"
-import { CHARACTER, ENCHANTS, enchantById, isKnownEnchant } from "@/lib/data"
+import {
+  CHARACTER,
+  ENCHANTS,
+  VIEW_COUNTS,
+  enchantById,
+  isKnownEnchant,
+  viewOf,
+  type View,
+} from "@/lib/data"
 import { STRINGS, useLang } from "@/lib/i18n"
 import { buildIndex, search } from "@/lib/search"
-import { SLOTS, type Enchant } from "@/lib/types"
+import { SLOTS, type Enchant, type Slot } from "@/lib/types"
 import { loadWowheadTooltips } from "@/lib/wowhead"
 
 const INDEX = buildIndex(ENCHANTS)
-const PRESENT_SLOTS = SLOTS.filter((s) => ENCHANTS.some((e) => e.slot === s))
+const slotsOf = (view: View) =>
+  SLOTS.filter((s) => ENCHANTS.some((e) => e.slot === s && viewOf(e) === view))
+const PRESENT_SLOTS: Record<View, readonly Slot[]> = {
+  learned: slotsOf("learned"),
+  missing: slotsOf("missing"),
+}
 
 export function App() {
   const [lang, setLang] = useLang()
   const t = STRINGS[lang]
   const [query, setQuery] = useState("")
-  const [slot, setSlot] = useState<SlotFilter>("ALL")
   const { selected, select, clear } = useHashSelection(isKnownEnchant)
+  const enchant = enchantById(selected)
+  // An enchant opened by a link or the browser's Back shows in its own view.
+  const [view, setView] = useState<View>(() =>
+    enchant ? viewOf(enchant) : "learned"
+  )
+  const [openEnchant, setOpenEnchant] = useState(enchant)
+  if (enchant !== openEnchant) {
+    setOpenEnchant(enchant)
+    if (enchant !== null && viewOf(enchant) !== view) setView(viewOf(enchant))
+  }
+  const otherView: View = view === "learned" ? "missing" : "learned"
+  // A slot the other view has and this one not shows all; switching back brings it back.
+  const [chosenSlot, setSlot] = useState<SlotFilter>("ALL")
+  const slots = PRESENT_SLOTS[view]
+  const slot: SlotFilter =
+    chosenSlot === "ALL" || slots.includes(chosenSlot) ? chosenSlot : "ALL"
   const desktop = useMediaQuery("(min-width: 1024px)")
 
   useEffect(() => {
@@ -45,14 +77,23 @@ export function App() {
   }, [])
 
   const ordered = useMemo(
-    () => [...ENCHANTS].sort((a, b) => a.order[lang] - b.order[lang]),
-    [lang]
+    () =>
+      ENCHANTS.filter((e) => viewOf(e) === view).sort(
+        (a, b) => a.order[lang] - b.order[lang]
+      ),
+    [lang, view]
   )
   const result = useMemo(() => search(INDEX, query), [query])
   const found = useMemo(() => {
     const ids = result.ids
     return ids === null ? ordered : ordered.filter((e) => ids.has(e.id))
   }, [ordered, result])
+  const foundInOtherView = useMemo(() => {
+    const ids = result.ids
+    return ENCHANTS.filter(
+      (e) => viewOf(e) === otherView && (ids === null || ids.has(e.id))
+    ).length
+  }, [otherView, result])
   const counts = useMemo(() => {
     const c = Object.fromEntries([
       ["ALL", found.length],
@@ -62,6 +103,22 @@ export function App() {
     return c
   }, [found])
   const shown = slot === "ALL" ? found : found.filter((e) => e.slot === slot)
+  const elsewhere: Elsewhere | null =
+    shown.length > 0
+      ? null
+      : found.length > 0
+        ? {
+            text: t.noneInSlot(found.length),
+            action: t.searchEverywhere,
+            onAction: () => setSlot("ALL"),
+          }
+        : foundInOtherView > 0
+          ? {
+              text: t.noneInView(t.views[otherView], foundInOtherView),
+              action: t.showView(t.views[otherView]),
+              onAction: () => setView(otherView),
+            }
+          : null
 
   // The card sits right under the sticky search bar, whatever height the chips wrap to.
   const bar = useRef<HTMLDivElement>(null)
@@ -76,7 +133,7 @@ export function App() {
 
   // New results start from the top of the list, not wherever it was scrolled to.
   const list = useRef<HTMLDivElement>(null)
-  const filters = `${query}\u0000${slot}`
+  const filters = `${query}\u0000${slot}\u0000${view}`
   const lastFilters = useRef(filters)
   useEffect(() => {
     if (lastFilters.current === filters) return
@@ -90,14 +147,21 @@ export function App() {
     if (window.scrollY > top) window.scrollTo({ top })
   }, [filters])
 
-  const enchant = enchantById(selected)
   // The drawer keeps showing the enchant while it slides away.
   const [drawerEnchant, setDrawerEnchant] = useState<Enchant | null>(enchant)
   if (enchant !== null && enchant !== drawerEnchant) setDrawerEnchant(enchant)
 
   return (
     <div className="min-h-svh">
-      <SiteHeader name={CHARACTER} lang={lang} t={t} onLang={setLang} />
+      <SiteHeader
+        name={CHARACTER}
+        lang={lang}
+        t={t}
+        onLang={setLang}
+        view={view}
+        onView={setView}
+        counts={VIEW_COUNTS}
+      />
 
       <main className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
         <div
@@ -111,13 +175,18 @@ export function App() {
             onQuery={setQuery}
             slot={slot}
             onSlot={setSlot}
-            slots={PRESENT_SLOTS}
+            slots={slots}
             counts={counts}
           />
         </div>
 
         <div className="lg:grid lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[minmax(0,24rem)_minmax(0,1fr)]">
           <div ref={list} className="-mx-3 min-w-0 lg:mx-0">
+            {view === "missing" && (
+              <p className="px-3 pt-3 text-xs text-muted-foreground">
+                {t.missingHint(CHARACTER)}
+              </p>
+            )}
             {result.switched !== null && (
               <p className="px-3 pt-3 text-xs text-muted-foreground">
                 {t.layoutHint(result.switched)}
@@ -129,8 +198,7 @@ export function App() {
               enchants={shown}
               selected={selected}
               onSelect={select}
-              elsewhere={found.length - shown.length}
-              onSearchEverywhere={() => setSlot("ALL")}
+              elsewhere={elsewhere}
             />
           </div>
 

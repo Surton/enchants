@@ -1,5 +1,6 @@
 // The site's data from the game's catalog and Wowhead's texts. English names and descriptions
-// fall back to the game's (enUS client), Russian ones to English.
+// fall back to the game's (enUS client), Russian ones to English. The enchants the enchanter has
+// not learned come from Wowhead's list instead: their slot by the English name.
 
 import {
   LANGS,
@@ -13,9 +14,11 @@ import {
   effectOf,
   placementOf,
   shortName,
+  slotOfName,
   type Effect,
   type Placement,
 } from "./enchant-text.ts"
+import type { ListedEnchant } from "./pages.ts"
 import type { GameRecipe } from "./savedvars.ts"
 import type { Cache } from "./wowhead.ts"
 
@@ -26,7 +29,19 @@ interface Draft {
   placement: Placement
 }
 
-function draft(recipe: GameRecipe, cache: Cache): Draft {
+/** An enchant of Wowhead's list as if the game had described it: without a description, which
+ *  comes from Wowhead anyway. */
+function listedRecipe(e: ListedEnchant, cache: Cache): GameRecipe {
+  return {
+    id: e.id,
+    name: e.name,
+    desc: null,
+    slot: slotOfName(cache.spell[e.id]?.en?.name ?? e.name),
+    reagents: e.reagents,
+  }
+}
+
+function draft(recipe: GameRecipe, cache: Cache, learned: boolean): Draft {
   const tip = cache.spell[recipe.id] ?? {}
   const nameEn = tip.en?.name ?? recipe.name
   const name = { en: nameEn, ru: tip.ru?.name ?? nameEn }
@@ -49,6 +64,7 @@ function draft(recipe: GameRecipe, cache: Cache): Draft {
       desc,
       icon: tip.en?.icon ?? tip.ru?.icon ?? null,
       reagents: recipe.reagents.map((r) => ({ item: r.item, qty: r.qty })),
+      learned,
     },
     placement: placementOf(short, effects),
   }
@@ -83,8 +99,16 @@ function ordered(drafts: Draft[], lang: Lang): Draft[] {
   return sorted.flat()
 }
 
-export function buildSiteData(recipes: GameRecipe[], cache: Cache): SiteData {
-  const drafts = recipes.map((r) => draft(r, cache))
+/** recipes: the learned enchants; others: those Forever characters have and the enchanter not. */
+export function buildSiteData(
+  recipes: GameRecipe[],
+  cache: Cache,
+  others: readonly ListedEnchant[] = []
+): SiteData {
+  const drafts = [
+    ...recipes.map((r) => draft(r, cache, true)),
+    ...others.map((e) => draft(listedRecipe(e, cache), cache, false)),
+  ]
   const position = new Map<number, Record<Lang, number>>()
   for (const lang of LANGS) {
     ordered(drafts, lang).forEach(({ enchant }, i) => {

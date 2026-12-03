@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 
 import { buildSiteData, iconsOf } from "./build.ts"
+import type { ListedEnchant } from "./pages.ts"
 import { readCatalog, type GameRecipe } from "./savedvars.ts"
 import type { Cache } from "./wowhead.ts"
 
@@ -188,6 +189,79 @@ describe("buildSiteData", () => {
       "inv_enchant_formulagood_01",
       "spell_holy_greaterheal",
     ])
+  })
+
+  it("has only learned enchants without others", () => {
+    expect(data.enchants.every((e) => e.learned)).toBe(true)
+  })
+})
+
+describe("buildSiteData with the enchants the enchanter lacks", () => {
+  const others: ListedEnchant[] = [
+    {
+      id: 13935,
+      name: "Enchant Boots - Agility",
+      reagents: [{ item: 11176, qty: 2 }],
+    },
+    {
+      id: 20034,
+      name: "Enchant Weapon - Crusader",
+      reagents: [{ item: 14344, qty: 4 }],
+    },
+  ]
+  const cache: Cache = {
+    ...CACHE,
+    spell: {
+      ...CACHE.spell,
+      "20034": {
+        en: {
+          name: "Enchant Weapon - Crusader",
+          icon: "spell_holy_weaponmastery",
+          quality: null,
+          desc: "Permanently enchant a melee weapon so that often when attacking in melee it heals for 75 to 125 and increases Strength by 100 for 15 sec.",
+        },
+        ru: {
+          name: "Чары для оружия: рыцарь",
+          icon: "spell_holy_weaponmastery",
+          quality: null,
+          desc: null,
+        },
+      },
+    },
+  }
+  const data = buildSiteData(RECIPES, cache, others)
+  const byId = new Map(data.enchants.map((e) => [e.id, e]))
+
+  it("marks them not learned and finds their slot by the English name", () => {
+    expect(byId.get(13935)).toMatchObject({
+      slot: "BOOTS",
+      name: { en: "Enchant Boots - Agility", ru: "Enchant Boots - Agility" },
+      reagents: [{ item: 11176, qty: 2 }],
+      learned: false,
+    })
+    expect(byId.get(20034)).toMatchObject({
+      slot: "WEAPON",
+      name: { en: "Enchant Weapon - Crusader", ru: "Чары для оружия: рыцарь" },
+      icon: "spell_holy_weaponmastery",
+      learned: false,
+    })
+    expect(byId.get(20012)?.learned).toBe(true)
+  })
+
+  it("lists their reagents with the others", () => {
+    expect(Object.keys(data.items)).toEqual([
+      "11083",
+      "11176",
+      "14344",
+      "16204",
+    ])
+  })
+
+  it("puts them in the list's order with the learned ones", () => {
+    const list = [...data.enchants]
+      .sort((a, b) => a.order.en - b.order.en)
+      .map((e) => e.id)
+    expect(list).toEqual([7426, 20012, 13815, 13887, 13935, 13644, 20034])
   })
 })
 

@@ -20,3 +20,17 @@ export function enchantById(id: number | null): Enchant | null {
 export function isKnownEnchant(id: number): boolean {
   return BY_ID.has(id)
 }
+
+/** The list shows one at a time: the enchants the enchanter knows, or those WoW Forever players
+ *  already have and the enchanter not ("Нет"). */
+export const VIEWS = ["learned", "missing"] as const
+export type View = (typeof VIEWS)[number]
+
+export function viewOf(enchant: Enchant): View {
+  return enchant.learned ? "learned" : "missing"
+}
+
+export const VIEW_COUNTS: Readonly<Record<View, number>> = {
+  learned: ENCHANTS.filter((e) => viewOf(e) === "learned").length,
+  missing: ENCHANTS.filter((e) => viewOf(e) === "missing").length,
+}

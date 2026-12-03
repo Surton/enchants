@@ -24,6 +24,7 @@ function enchant(
     icon: null,
     order: { en: id, ru: id },
     reagents: [],
+    learned: true,
   }
 }
 

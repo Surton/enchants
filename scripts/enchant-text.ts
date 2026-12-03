@@ -1,10 +1,31 @@
 // Short names and one-line effects of enchants, and their place in the list: the same stat
 // together, the strongest first. Works on Wowhead's texts in English and Russian.
 
-import type { Lang } from "../src/lib/types.ts"
+import type { Lang, Slot } from "../src/lib/types.ts"
+
+// The slot by the English name, as Enchantoo tells it when the game gives no category (NAME_SLOT
+// in its Catalog.lua). "2H Weapon" goes before "Weapon".
+const NAME_SLOTS: readonly [RegExp, Slot][] = [
+  [/^Enchant 2H Weapon\b/, "WEAPON2H"],
+  [/^Enchant Weapon\b/, "WEAPON"],
+  [/^Enchant Chest\b/, "CHEST"],
+  [/^Enchant Bracer\b/, "BRACER"],
+  [/^Enchant Gloves\b/, "GLOVES"],
+  [/^Enchant Boots\b/, "BOOTS"],
+  [/^Enchant Cloak\b/, "CLOAK"],
+  [/^Enchant Shield\b/, "SHIELD"],
+  [/^Enchant Necklace\b/, "NECK"],
+  [/^Enchant Off-Hand\b/, "OFFHAND"],
+]
+
+/** "Enchant 2H Weapon - Lesser Spirit" → WEAPON2H; OTHER for a name of no slot. */
+export function slotOfName(nameEn: string): Slot {
+  return NAME_SLOTS.find(([re]) => re.test(nameEn))?.[1] ?? "OTHER"
+}
 
 const EN_PREFIX = /^Enchant .+? - /
-const RU_PREFIX = /^Чары для .+?(?::\s*|\s+[-–—]\s+)/
+// Wowhead names one enchant in Russian as its recipe: "Формула: зачаровывание щита: малый блок".
+const RU_PREFIX = /^(?:Чары для|Формула: зачаровывание) .+?(?::\s*|\s+[-–—]\s+)/
 
 export function capitalize(s: string): string {
   return s.charAt(0).toLocaleUpperCase() + s.slice(1)
@@ -51,7 +72,8 @@ const EN_DAMAGE =
   /^do \+?(?<n>\d+) (?:additional )?(?:points? of )?damage(?<rest>[^\d]*)$/i
 const EN_MANA = /^restore (?<n>\d+) mana every 5 seconds$/i
 
-/** One name for a stat however the description words it: "Fire Resistance", "Defense". */
+/** One name for a stat however the description words it: "Fire Resistance", "Defense",
+ *  "Healing" for "the wearer's healing spells" and "the effects of your healing spells". */
 function enStat(stat: string): string {
   return capitalize(
     stat
@@ -62,6 +84,10 @@ function enStat(stat: string): string {
         (_, school: string) => `${capitalize(school)} Resistance`
       )
       .replace(/^defense skill$/i, "Defense")
+      .replace(
+        /^(?:the )?(?:wearer's |effects of your )?(healing|damage) spells$/i,
+        "$1"
+      )
   )
 }
 

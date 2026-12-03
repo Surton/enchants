@@ -1,15 +1,28 @@
 // npm run import [-- <path to Enchantoo.lua>] [-- --refresh]
-// Reads the enchanter's catalog from the game's SavedVariables, adds names in both languages,
-// effects and icons from Wowhead, and writes src/data/enchants.json. The path comes from the
-// argument or from ENCHANTOO_SAVED_VARIABLES in .env.local. --refresh asks Wowhead again for all.
+// Reads the enchanter's catalog from the game's SavedVariables and the Wowhead pages saved by hand
+// in wowhead-pages/, adds names in both languages, effects and icons from Wowhead's tooltip API,
+// and writes src/data/enchants.json: the learned enchants and those Forever characters already
+// have that the enchanter does not. The path comes from the argument or from
+// ENCHANTOO_SAVED_VARIABLES in .env.local. --refresh asks the tooltip API again for all.
 
 import { existsSync } from "node:fs"
 import { mkdir, readFile, writeFile } from "node:fs/promises"
-import { dirname } from "node:path"
+import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 
 import type { SiteData } from "../src/lib/types.ts"
 import { buildSiteData, iconsOf } from "./build.ts"
+import { changes } from "./changes.ts"
+import {
+  foreverJson,
+  linksHtml,
+  missingEnchants,
+  readForever,
+  withPages,
+  type ForeverData,
+  type Missing,
+} from "./forever.ts"
+import { LINKS_FILE, readSavedPages } from "./pages.ts"
 import { readCatalog } from "./savedvars.ts"
 import {
   cacheJson,
@@ -23,6 +36,8 @@ const root = (path: string) =>
   fileURLToPath(new URL(`../${path}`, import.meta.url))
 const DATA_FILE = root("src/data/enchants.json")
 const CACHE_FILE = root("data/wowhead.json")
+const FOREVER_FILE = root("data/forever.json")
+const PAGES_DIR = root("wowhead-pages")
 const ICON_DIR = root("public/icons")
 const ENV_FILE = root(".env.local")
 
@@ -43,21 +58,26 @@ async function readOld(): Promise<SiteData | null> {
   return JSON.parse(await readFile(DATA_FILE, "utf8")) as SiteData
 }
 
-/** What changed for a visitor: learned and forgotten enchants, changed reagents. */
-function changes(old: SiteData | null, next: SiteData): string[] {
-  if (!old) return [`Первый импорт: ${next.enchants.length} чантов.`]
-  const before = new Map(old.enchants.map((e) => [e.id, e]))
-  const after = new Map(next.enchants.map((e) => [e.id, e]))
-  const lines: string[] = []
-  for (const e of next.enchants) {
-    const was = before.get(e.id)
-    if (!was) lines.push(`+ ${e.name.en}`)
-    else if (JSON.stringify(was.reagents) !== JSON.stringify(e.reagents))
-      lines.push(`~ ${e.name.en}: другие реагенты`)
-  }
-  for (const e of old.enchants) {
-    if (!after.has(e.id)) lines.push(`− ${e.name.en}`)
-  }
+/** "2026-12-03" → "03.12". */
+const shortDay = (day: string) => day.split("-").reverse().slice(0, 2).join(".")
+
+/** Where "Нет" stands: what the saved pages told and what is left to save. */
+function foreverSummary(forever: ForeverData, missing: Missing): string[] {
+  const links = join(PAGES_DIR, LINKS_FILE)
+  if (forever.list === null)
+    return [
+      `«Нет» пуст: нет списка чантов Forever. Сохрани страницы по ссылкам из ${links} и снова запусти импорт.`,
+    ]
+  const total =
+    missing.available.length + missing.nobody.length + missing.unchecked.length
+  const lines = [
+    `Не выучено ${total} из ${forever.list.enchants.length} чантов Forever (список от ${shortDay(forever.list.at)}): ` +
+      `у игроков есть ${missing.available.length} — они в «Нет», ни у кого ${missing.nobody.length}, без страницы ${missing.unchecked.length}.`,
+  ]
+  if (missing.unchecked.length > 0)
+    lines.push(
+      `Сохрани страницы без проверки по ссылкам из ${links} и снова запусти импорт.`
+    )
   return lines
 }
 
@@ -67,15 +87,23 @@ async function main() {
   const recipes = readCatalog(await readFile(file))
   console.log(`Каталог: ${recipes.length} чантов.`)
 
+  const pages = await readSavedPages(PAGES_DIR)
+  if (pages.unread.length > 0)
+    console.log(
+      `Не разобрал в wowhead-pages: ${pages.unread.join(", ")}. Сохрани их заново как «Веб-страница, только HTML».`
+    )
+  const forever = withPages(await readForever(FOREVER_FILE), pages)
+  const missing = missingEnchants(forever, new Set(recipes.map((r) => r.id)))
+  const others = missing.available
+
   const cache: Cache = process.argv.includes("--refresh")
     ? { spell: {}, item: {} }
     : await readCache(CACHE_FILE)
-  const items = [
-    ...new Set(recipes.flatMap((r) => r.reagents.map((g) => g.item))),
-  ]
+  const all = [...recipes, ...others]
+  const items = [...new Set(all.flatMap((r) => r.reagents.map((g) => g.item)))]
   const filled = await fillCache(
     cache,
-    { spell: recipes.map((r) => r.id), item: items },
+    { spell: all.map((r) => r.id), item: items },
     (done, total) => {
       if (done === total || done % 25 === 0)
         console.log(`Wowhead: ${done}/${total}`)
@@ -87,18 +115,25 @@ async function main() {
     )
   }
 
-  const data = buildSiteData(recipes, cache)
+  const data = buildSiteData(recipes, cache, others)
   const newIcons = await fetchIcons(iconsOf(data), ICON_DIR)
   const lines = changes(await readOld(), data)
 
   await mkdir(dirname(CACHE_FILE), { recursive: true })
   await writeFile(CACHE_FILE, cacheJson(cache))
+  await writeFile(FOREVER_FILE, foreverJson(forever))
+  await mkdir(PAGES_DIR, { recursive: true })
+  await writeFile(
+    join(PAGES_DIR, LINKS_FILE),
+    linksHtml(forever, missing, PAGES_DIR)
+  )
   await mkdir(dirname(DATA_FILE), { recursive: true })
   await writeFile(DATA_FILE, JSON.stringify(data, null, 2) + "\n")
 
   console.log(
     lines.length > 0 ? lines.join("\n") : "Список чантов не изменился."
   )
+  for (const line of foreverSummary(forever, missing)) console.log(line)
   if (newIcons > 0) console.log(`Новых иконок: ${newIcons}.`)
   console.log(
     "Готово: src/data/enchants.json. Посмотреть — npm run dev; выложить — commit и push."

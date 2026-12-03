@@ -11,7 +11,7 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@/components/ui/empty"
-import { ITEMS } from "@/lib/data"
+import { CHARACTER, ITEMS } from "@/lib/data"
 import type { Strings } from "@/lib/i18n"
 import type { Enchant, Lang } from "@/lib/types"
 import { cn } from "@/lib/utils"
@@ -58,6 +58,15 @@ export function EnchantCard({
               </Badge>
               <span className="min-w-0 select-all">{otherName}</span>
             </p>
+          )}
+          {!enchant.learned && (
+            <Badge
+              variant="secondary"
+              className="mt-2"
+              title={t.notLearnedHint(CHARACTER)}
+            >
+              {t.notLearned}
+            </Badge>
           )}
         </div>
       </div>

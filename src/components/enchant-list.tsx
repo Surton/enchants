@@ -17,6 +17,14 @@ export function enchantRowId(id: number): string {
   return `enchant-${id}`
 }
 
+/** Where the search did find enchants when the list has none: in other slots or the other view. */
+export interface Elsewhere {
+  text: string
+  /** The button that shows them. */
+  action: string
+  onAction: () => void
+}
+
 /** The enchants under slot headings, in the order the import gave them. */
 export function EnchantList({
   lang,
@@ -25,7 +33,6 @@ export function EnchantList({
   selected,
   onSelect,
   elsewhere,
-  onSearchEverywhere,
 }: {
   lang: Lang
   t: Strings
@@ -33,9 +40,7 @@ export function EnchantList({
   enchants: readonly Enchant[]
   selected: number | null
   onSelect: (id: number) => void
-  /** Found in other slots when the chosen one has none. */
-  elsewhere: number
-  onSearchEverywhere: () => void
+  elsewhere: Elsewhere | null
 }) {
   if (enchants.length === 0) {
     return (
@@ -45,14 +50,12 @@ export function EnchantList({
             <SearchXIcon />
           </EmptyMedia>
           <EmptyTitle>{t.noneTitle}</EmptyTitle>
-          <EmptyDescription>
-            {elsewhere > 0 ? t.noneInSlot(elsewhere) : t.noneText}
-          </EmptyDescription>
+          <EmptyDescription>{elsewhere?.text ?? t.noneText}</EmptyDescription>
         </EmptyHeader>
-        {elsewhere > 0 && (
+        {elsewhere && (
           <EmptyContent>
-            <Button variant="outline" size="sm" onClick={onSearchEverywhere}>
-              {t.searchEverywhere}
+            <Button variant="outline" size="sm" onClick={elsewhere.onAction}>
+              {elsewhere.action}
             </Button>
           </EmptyContent>
         )}
