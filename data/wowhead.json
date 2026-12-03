@@ -1246,6 +1246,20 @@
         "desc": "Наложение на наручи чар, восполняющих 4 ед. маны раз в 5 сек."
       }
     },
+    "23802": {
+      "ru": {
+        "name": "Чары для браслетов: мощь исцеления",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, усиливающие исцеление от заклинаний максимум на 24 ед. и увеличивающие урон от них максимум на 8 ед."
+      },
+      "en": {
+        "name": "Enchant Bracer - Healing Power",
+        "icon": "inv_misc_note_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to increase the effects of your healing spells by up to 24 and the effects of your damage spells by up to 8."
+      }
+    },
     "27837": {
       "en": {
         "name": "Enchant 2H Weapon - Agility",
@@ -1370,6 +1384,20 @@
         "icon": "inv_enchant_formulagood_01",
         "quality": null,
         "desc": "Применяет к перчаткам чары, повышающие навык снятия шкур на 10."
+      }
+    },
+    "1248599": {
+      "en": {
+        "name": "Enchant Bracer - Superior Agility",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Permanently enchant bracers to give +9 Agility."
+      },
+      "ru": {
+        "name": "Чары для наручей: высшая ловкость",
+        "icon": "inv_enchant_formulagood_01",
+        "quality": null,
+        "desc": "Применяет к наручам чары, повышающие ловкость на 9."
       }
     },
     "1248607": {
@@ -2084,6 +2112,20 @@
       "ru": {
         "name": "Истлевшая шовная нить поганища",
         "icon": "inv_misc_pelt_boar_ruin_03",
+        "quality": 2,
+        "desc": null
+      }
+    },
+    "12803": {
+      "en": {
+        "name": "Living Essence",
+        "icon": "spell_nature_abolishmagic",
+        "quality": 2,
+        "desc": null
+      },
+      "ru": {
+        "name": "Субстанция Жизни",
+        "icon": "spell_nature_abolishmagic",
         "quality": 2,
         "desc": null
       }
